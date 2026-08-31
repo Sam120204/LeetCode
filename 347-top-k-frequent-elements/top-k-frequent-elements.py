@@ -1,35 +1,26 @@
-import heapq
-class Solution(object):
-    def topKFrequent(self, nums, k):
-        """
-        :type nums: List[int]
-        :type k: int
-        :rtype: List[int]
-        """
-        # count freq
+class Solution:
+    def topKFrequent(self, nums: List[int], k: int) -> List[int]:
         freq = {}
-        for num in nums:
-            if num in freq:
-                freq[num] += 1
+        for i in nums:
+            if i  not in freq:
+                freq[i] = 1
             else:
-                freq[num] = 1
-        # freq = {1:3, 2:2, 3:1}
-        # how to use heap? 
-        # using min-heap of size k
-        heap = []
+                freq[i] += 1
+
+        top_freq_map = {}
+        count = []
         for key in freq:
-            val = freq[key]
-            heapq.heappush(heap, (val, key))
-            if len(heap) > k:
-                heapq.heappop(heap)
+            if freq[key] not in top_freq_map:
+                top_freq_map[freq[key]] = [key]
+                count.append(-freq[key])
+            else:
+                top_freq_map[freq[key]].append(key)
 
-        # from here, heap only contains top k elements
-        # res = []
-        # for (key, val) in heap:
-        #     res.append(val)
-
-        res = [val for (key, val) in heap]
+        res = []
+        heapq.heapify(count)
+        while k > 0:
+            cur = heapq.heappop(count)
+            for i in top_freq_map[-cur]:
+                k-=1
+                res.append(i)
         return res
-
-
-        
