@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "labuladong": {
+      "type": "http",
+      "url": "https://labuladong.online/api/v1/mcp/?lang=zh&code_lang=python"
+    }
+  }
+}
