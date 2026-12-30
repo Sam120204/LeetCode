@@ -1,7 +1,7 @@
 # Hot 100 ACM Plan (Python)
 
-- **Dates:** 2026-12-30 to 2027-03-19, then a catch-up weekend (03-20 and 03-21)
-- **Time (Toronto):** 9:00-10:00 pm through Jan 3 and on weekends; 9:00-9:40 pm on weekdays from Jan 4
+- **Dates:** 2026-12-30 to 2027-03-18, then catch-up days through 2027-03-21
+- **Time (Toronto):** 9:00-10:00 pm through Jan 3 and on weekends and holidays (Family Day, Feb 15); 9:00-9:40 pm on other weekdays from Jan 4
 - **Calendar:** import [hot100.ics](hot100.ics)
 
 ## How to use each session
@@ -9,13 +9,13 @@
 | Session | Split |
 |---|---|
 | Weekday, 1 medium (40 min) | 20 try, 10 read the solution, 10 rewrite and run in ACM mode |
-| Weekend, 2 mediums (60 min) | 30 each, same split |
+| Weekend or holiday, 2 mediums (60 min) | 30 each, same split |
 | Weekend, 1 hard (60 min) | 30 try, 15 read the solution, 15 rewrite and run |
 | Easy problems | 20 each |
 
 - Stuck when the "try" time ends? Read the solution. Do not run over.
-- Bad day? One problem still counts. Move the rest to the catch-up weekend.
-- Mark problems you needed the solution for with ★ and redo them in the catch-up weekend.
+- Bad day? One problem still counts. Move the rest to the catch-up days.
+- Mark problems you needed the solution for with ★ and redo them in the catch-up days.
 - Read the linked guide before the session if you can, for example on your commute.
 
 ## Schedule
@@ -115,50 +115,51 @@
 ### Week of 2027-02-15
 
 - [ ] Mon 02-15 · 208. [Implement Trie Prefix Tree](https://labuladong.online/zh/problem/leetcode/implement-trie-prefix-tree/) 实现 Trie (前缀树) · Medium
-- [ ] Tue 02-16 · 46. [Permutations](https://labuladong.online/zh/problem/leetcode/permutations/) 全排列 · Medium · [guide](https://labuladong.online/zh/algo/essential-technique/backtrack-framework/)
-- [ ] Wed 02-17 · 78. [Subsets](https://labuladong.online/zh/problem/leetcode/subsets/) 子集 · Medium · [guide](https://labuladong.online/zh/algo/essential-technique/permutation-combination-subset-all-in-one/)
-- [ ] Thu 02-18 · 39. [Combination Sum](https://labuladong.online/zh/problem/leetcode/combination-sum/) 组合总和 · Medium
-- [ ] Fri 02-19 · 17. [Letter Combinations Of A Phone Number](https://labuladong.online/zh/problem/leetcode/letter-combinations-of-a-phone-number/) 电话号码的字母组合 · Medium
+- [ ] Mon 02-15 · 46. [Permutations](https://labuladong.online/zh/problem/leetcode/permutations/) 全排列 · Medium · [guide](https://labuladong.online/zh/algo/essential-technique/backtrack-framework/)
+- [ ] Tue 02-16 · 78. [Subsets](https://labuladong.online/zh/problem/leetcode/subsets/) 子集 · Medium · [guide](https://labuladong.online/zh/algo/essential-technique/permutation-combination-subset-all-in-one/)
+- [ ] Wed 02-17 · 39. [Combination Sum](https://labuladong.online/zh/problem/leetcode/combination-sum/) 组合总和 · Medium
+- [ ] Thu 02-18 · 17. [Letter Combinations Of A Phone Number](https://labuladong.online/zh/problem/leetcode/letter-combinations-of-a-phone-number/) 电话号码的字母组合 · Medium
+- [ ] Fri 02-19 · 22. [Generate Parentheses](https://labuladong.online/zh/problem/leetcode/generate-parentheses/) 括号生成 · Medium
 - [ ] Sat 02-20 · 25. [Reverse Nodes In K Group](https://labuladong.online/zh/problem/leetcode/reverse-nodes-in-k-group/) K 个一组翻转链表 · Hard
 - [ ] Sun 02-21 · 23. [Merge K Sorted Lists](https://labuladong.online/zh/problem/leetcode/merge-k-sorted-lists/) 合并 K 个升序链表 · Hard
 
 ### Week of 2027-02-22
 
-- [ ] Mon 02-22 · 22. [Generate Parentheses](https://labuladong.online/zh/problem/leetcode/generate-parentheses/) 括号生成 · Medium
-- [ ] Tue 02-23 · 131. [Palindrome Partitioning](https://labuladong.online/zh/problem/leetcode/palindrome-partitioning/) 分割回文串 · Medium
-- [ ] Wed 02-24 · 79. [Word Search](https://labuladong.online/zh/problem/leetcode/word-search/) 单词搜索 · Medium
-- [ ] Thu 02-25 · 215. [Kth Largest Element In An Array](https://labuladong.online/zh/problem/leetcode/kth-largest-element-in-an-array/) 数组中的第K个最大元素 · Medium
-- [ ] Fri 02-26 · 347. [Top K Frequent Elements](https://labuladong.online/zh/problem/leetcode/top-k-frequent-elements/) 前 K 个高频元素 · Medium
+- [ ] Mon 02-22 · 131. [Palindrome Partitioning](https://labuladong.online/zh/problem/leetcode/palindrome-partitioning/) 分割回文串 · Medium
+- [ ] Tue 02-23 · 79. [Word Search](https://labuladong.online/zh/problem/leetcode/word-search/) 单词搜索 · Medium
+- [ ] Wed 02-24 · 215. [Kth Largest Element In An Array](https://labuladong.online/zh/problem/leetcode/kth-largest-element-in-an-array/) 数组中的第K个最大元素 · Medium
+- [ ] Thu 02-25 · 347. [Top K Frequent Elements](https://labuladong.online/zh/problem/leetcode/top-k-frequent-elements/) 前 K 个高频元素 · Medium
+- [ ] Fri 02-26 · 55. [Jump Game](https://labuladong.online/zh/problem/leetcode/jump-game/) 跳跃游戏 · Medium · [guide](https://labuladong.online/zh/algo/essential-technique/greedy/)
 - [ ] Sat 02-27 · 84. [Largest Rectangle In Histogram](https://labuladong.online/zh/problem/leetcode/largest-rectangle-in-histogram/) 柱状图中最大的矩形 · Hard · [guide](https://labuladong.online/zh/algo/problem-set/monotonic-stack/)
 - [ ] Sun 02-28 · 124. [Binary Tree Maximum Path Sum](https://labuladong.online/zh/problem/leetcode/binary-tree-maximum-path-sum/) 二叉树中的最大路径和 · Hard
 
 ### Week of 2027-03-01
 
-- [ ] Mon 03-01 · 55. [Jump Game](https://labuladong.online/zh/problem/leetcode/jump-game/) 跳跃游戏 · Medium · [guide](https://labuladong.online/zh/algo/essential-technique/greedy/)
-- [ ] Tue 03-02 · 45. [Jump Game II](https://labuladong.online/zh/problem/leetcode/jump-game-ii/) 跳跃游戏 II · Medium
-- [ ] Wed 03-03 · 763. [Partition Labels](https://labuladong.online/zh/problem/leetcode/partition-labels/) 划分字母区间 · Medium
-- [ ] Thu 03-04 · 198. [House Robber](https://labuladong.online/zh/problem/leetcode/house-robber/) 打家劫舍 · Medium · [guide](https://labuladong.online/zh/algo/essential-technique/dynamic-programming-framework/)
-- [ ] Fri 03-05 · 279. [Perfect Squares](https://labuladong.online/zh/problem/leetcode/perfect-squares/) 完全平方数 · Medium
+- [ ] Mon 03-01 · 45. [Jump Game II](https://labuladong.online/zh/problem/leetcode/jump-game-ii/) 跳跃游戏 II · Medium
+- [ ] Tue 03-02 · 763. [Partition Labels](https://labuladong.online/zh/problem/leetcode/partition-labels/) 划分字母区间 · Medium
+- [ ] Wed 03-03 · 198. [House Robber](https://labuladong.online/zh/problem/leetcode/house-robber/) 打家劫舍 · Medium · [guide](https://labuladong.online/zh/algo/essential-technique/dynamic-programming-framework/)
+- [ ] Thu 03-04 · 279. [Perfect Squares](https://labuladong.online/zh/problem/leetcode/perfect-squares/) 完全平方数 · Medium
+- [ ] Fri 03-05 · 322. [Coin Change](https://labuladong.online/zh/problem/leetcode/coin-change/) 零钱兑换 · Medium
 - [ ] Sat 03-06 · 51. [N Queens](https://labuladong.online/zh/problem/leetcode/n-queens/) N 皇后 · Hard
 - [ ] Sun 03-07 · 295. [Find Median From Data Stream](https://labuladong.online/zh/problem/leetcode/find-median-from-data-stream/) 数据流的中位数 · Hard
 
 ### Week of 2027-03-08
 
-- [ ] Mon 03-08 · 322. [Coin Change](https://labuladong.online/zh/problem/leetcode/coin-change/) 零钱兑换 · Medium
-- [ ] Tue 03-09 · 139. [Word Break](https://labuladong.online/zh/problem/leetcode/word-break/) 单词拆分 · Medium
-- [ ] Wed 03-10 · 300. [Longest Increasing Subsequence](https://labuladong.online/zh/problem/leetcode/longest-increasing-subsequence/) 最长递增子序列 · Medium
-- [ ] Thu 03-11 · 152. [Maximum Product Subarray](https://labuladong.online/zh/problem/leetcode/maximum-product-subarray/) 乘积最大子数组 · Medium
-- [ ] Fri 03-12 · 416. [Partition Equal Subset Sum](https://labuladong.online/zh/problem/leetcode/partition-equal-subset-sum/) 分割等和子集 · Medium · [guide](https://labuladong.online/zh/algo/dynamic-programming/knapsack2/)
+- [ ] Mon 03-08 · 139. [Word Break](https://labuladong.online/zh/problem/leetcode/word-break/) 单词拆分 · Medium
+- [ ] Tue 03-09 · 300. [Longest Increasing Subsequence](https://labuladong.online/zh/problem/leetcode/longest-increasing-subsequence/) 最长递增子序列 · Medium
+- [ ] Wed 03-10 · 152. [Maximum Product Subarray](https://labuladong.online/zh/problem/leetcode/maximum-product-subarray/) 乘积最大子数组 · Medium
+- [ ] Thu 03-11 · 416. [Partition Equal Subset Sum](https://labuladong.online/zh/problem/leetcode/partition-equal-subset-sum/) 分割等和子集 · Medium · [guide](https://labuladong.online/zh/algo/dynamic-programming/knapsack2/)
+- [ ] Fri 03-12 · 62. [Unique Paths](https://labuladong.online/zh/problem/leetcode/unique-paths/) 不同路径 · Medium
 - [ ] Sat 03-13 · 4. [Median Of Two Sorted Arrays](https://labuladong.online/zh/problem/leetcode/median-of-two-sorted-arrays/) 寻找两个正序数组的中位数 · Hard
 - [ ] Sun 03-14 · 32. [Longest Valid Parentheses](https://labuladong.online/zh/problem/leetcode/longest-valid-parentheses/) 最长有效括号 · Hard
 
 ### Week of 2027-03-15
 
-- [ ] Mon 03-15 · 62. [Unique Paths](https://labuladong.online/zh/problem/leetcode/unique-paths/) 不同路径 · Medium
-- [ ] Tue 03-16 · 64. [Minimum Path Sum](https://labuladong.online/zh/problem/leetcode/minimum-path-sum/) 最小路径和 · Medium
-- [ ] Wed 03-17 · 5. [Longest Palindromic Substring](https://labuladong.online/zh/problem/leetcode/longest-palindromic-substring/) 最长回文子串 · Medium
-- [ ] Thu 03-18 · 1143. [Longest Common Subsequence](https://labuladong.online/zh/problem/leetcode/longest-common-subsequence/) 最长公共子序列 · Medium
-- [ ] Fri 03-19 · 72. [Edit Distance](https://labuladong.online/zh/problem/leetcode/edit-distance/) 编辑距离 · Hard · [guide](https://labuladong.online/zh/algo/dynamic-programming/edit-distance/)
+- [ ] Mon 03-15 · 64. [Minimum Path Sum](https://labuladong.online/zh/problem/leetcode/minimum-path-sum/) 最小路径和 · Medium
+- [ ] Tue 03-16 · 5. [Longest Palindromic Substring](https://labuladong.online/zh/problem/leetcode/longest-palindromic-substring/) 最长回文子串 · Medium
+- [ ] Wed 03-17 · 1143. [Longest Common Subsequence](https://labuladong.online/zh/problem/leetcode/longest-common-subsequence/) 最长公共子序列 · Medium
+- [ ] Thu 03-18 · 72. [Edit Distance](https://labuladong.online/zh/problem/leetcode/edit-distance/) 编辑距离 · Hard · [guide](https://labuladong.online/zh/algo/dynamic-programming/edit-distance/)
+- [ ] Fri 03-19 · Catch up and redo ★ problems
 - [ ] Sat 03-20 · Catch up and redo ★ problems
 - [ ] Sun 03-21 · Catch up and redo ★ problems
 
