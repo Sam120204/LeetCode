@@ -1,0 +1,1293 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Hot100 Plan//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:LeetCode Hot 100
+X-WR-TIMEZONE:America/Toronto
+BEGIN:VTIMEZONE
+TZID:America/Toronto
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0500
+TZOFFSETTO:-0400
+TZNAME:EDT
+DTSTART:20070311T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0400
+TZOFFSETTO:-0500
+TZNAME:EST
+DTSTART:20071104T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:hot100-20261230@leetcode-plan
+DTSTAMP:20261230T000000Z
+DTSTART;TZID=America/Toronto:20261230T210000
+DTEND;TZID=America/Toronto:20261230T220000
+SUMMARY:LC: ACM input/output template + ACM T-test-case template + 1. Two
+  Sum + 283. Move Zeroes
+DESCRIPTION:ACM input/output template\nhttps://labuladong.online/zh/probl
+ em/core/sum-of-two/\n\nACM T-test-case template\nhttps://labuladong.onli
+ ne/zh/problem/core/sum-of-array/\n\n1. Two Sum (两数之和) - Easy\nht
+ tps://labuladong.online/zh/problem/leetcode/two-sum/\n\n283. Move Zeroes
+  (移动零) - Easy\nhttps://labuladong.online/zh/problem/leetcode/move-
+ zeroes/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:LC: ACM input/output template + ACM T-test-case template + 1.
+  Two Sum + 283. Move Zeroes
+TRIGGER:-PT10M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:hot100-20261231@leetcode-plan
+DTSTAMP:20261230T000000Z
+DTSTART;TZID=America/Toronto:20261231T210000
+DTEND;TZID=America/Toronto:20261231T220000
+SUMMARY:LC: 121. Best Time To Buy And Sell Stock + 169. Majority Element 
+ + 136. Single Number
+DESCRIPTION:121. Best Time To Buy And Sell Stock (买卖股票的最佳
+ 时机) - Easy\nhttps://labuladong.online/zh/problem/leetcode/best-time-
+ to-buy-and-sell-stock/\n\n169. Majority Element (多数元素) - Easy\nh
+ ttps://labuladong.online/zh/problem/leetcode/majority-element/\n\n136. S
+ ingle Number (只出现一次的数字) - Easy\nhttps://labuladong.onlin
+ e/zh/problem/leetcode/single-number/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:LC: 121. Best Time To Buy And Sell Stock + 169. Majority Elem
+ ent + 136. Single Number
+TRIGGER:-PT10M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:hot100-20270101@leetcode-plan
+DTSTAMP:20261230T000000Z
+DTSTART;TZID=America/Toronto:20270101T210000
+DTEND;TZID=America/Toronto:20270101T220000
+SUMMARY:LC: 35. Search Insert Position + 20. Valid Parentheses + 118. Pas
+ cals Triangle
+DESCRIPTION:35. Search Insert Position (搜索插入位置) - Easy\nhttps
+ ://labuladong.online/zh/problem/leetcode/search-insert-position/\n\n20. 
+ Valid Parentheses (有效的括号) - Easy\nhttps://labuladong.online/zh
+ /problem/leetcode/valid-parentheses/\n\n118. Pascals Triangle (杨辉三
+ 角) - Easy\nhttps://labuladong.online/zh/problem/leetcode/pascals-trian
+ gle/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:LC: 35. Search Insert Position + 20. Valid Parentheses + 118.
+  Pascals Triangle
+TRIGGER:-PT10M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:hot100-20270102@leetcode-plan
+DTSTAMP:20261230T000000Z
+DTSTART;TZID=America/Toronto:20270102T210000
+DTEND;TZID=America/Toronto:20270102T220000
+SUMMARY:LC: 70. Climbing Stairs + 21. Merge Two Sorted Lists + 206. Rever
+ se Linked List
+DESCRIPTION:70. Climbing Stairs (爬楼梯) - Easy\nhttps://labuladong.on
+ line/zh/problem/leetcode/climbing-stairs/\n\n21. Merge Two Sorted Lists 
+ (合并两个有序链表) - Easy\nhttps://labuladong.online/zh/problem/
+ leetcode/merge-two-sorted-lists/\n\n206. Reverse Linked List (反转链
+ 表) - Easy\nhttps://labuladong.online/zh/problem/leetcode/reverse-linke
+ d-list/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:LC: 70. Climbing Stairs + 21. Merge Two Sorted Lists + 206. R
+ everse Linked List
+TRIGGER:-PT10M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:hot100-20270103@leetcode-plan
+DTSTAMP:20261230T000000Z
+DTSTART;TZID=America/Toronto:20270103T210000
+DTEND;TZID=America/Toronto:20270103T220000
+SUMMARY:LC: 141. Linked List Cycle + 160. Intersection Of Two Linked List
+ s + 234. Palindrome Linked List + ACM build tree from level order
+DESCRIPTION:141. Linked List Cycle (环形链表) - Easy\nhttps://labulad
+ ong.online/zh/problem/leetcode/linked-list-cycle/\n\n160. Intersection O
+ f Two Linked Lists (相交链表) - Easy\nhttps://labuladong.online/zh/p
+ roblem/leetcode/intersection-of-two-linked-lists/\n\n234. Palindrome Lin
+ ked List (回文链表) - Easy\nhttps://labuladong.online/zh/problem/lee
+ tcode/palindrome-linked-list/\n\nACM build tree from level order\nhttps:
+ //labuladong.online/zh/problem/core/parse-binary-tree-ii/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:LC: 141. Linked List Cycle + 160. Intersection Of Two Linked 
+ Lists + 234. Palindrome Linked List + ACM build tree from level order
+TRIGGER:-PT10M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:hot100-20270104@leetcode-plan
+DTSTAMP:20261230T000000Z
+DTSTART;TZID=America/Toronto:20270104T210000
+DTEND;TZID=America/Toronto:20270104T214000
+SUMMARY:LC: 94. Binary Tree Inorder Traversal + 104. Maximum Depth Of Bin
+ ary Tree
+DESCRIPTION:94. Binary Tree Inorder Traversal (二叉树的中序遍历) 
+ - Easy\nhttps://labuladong.online/zh/problem/leetcode/binary-tree-inorde
+ r-traversal/\nGuide: https://labuladong.online/zh/algo/essential-techniq
+ ue/binary-tree-summary/\n\n104. Maximum Depth Of Binary Tree (二叉树
+ 的最大深度) - Easy\nhttps://labuladong.online/zh/problem/leetcode/m
+ aximum-depth-of-binary-tree/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:LC: 94. Binary Tree Inorder Traversal + 104. Maximum Depth Of
+  Binary Tree
+TRIGGER:-PT10M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:hot100-20270105@leetcode-plan
+DTSTAMP:20261230T000000Z
+DTSTART;TZID=America/Toronto:20270105T210000
+DTEND;TZID=America/Toronto:20270105T214000
+SUMMARY:LC: 226. Invert Binary Tree + 101. Symmetric Tree
+DESCRIPTION:226. Invert Binary Tree (翻转二叉树) - Easy\nhttps://lab
+ uladong.online/zh/problem/leetcode/invert-binary-tree/\n\n101. Symmetric
+  Tree (对称二叉树) - Easy\nhttps://labuladong.online/zh/problem/lee
+ tcode/symmetric-tree/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:LC: 226. Invert Binary Tree + 101. Symmetric Tree
+TRIGGER:-PT10M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:hot100-20270106@leetcode-plan
+DTSTAMP:20261230T000000Z
+DTSTART;TZID=America/Toronto:20270106T210000
+DTEND;TZID=America/Toronto:20270106T214000
+SUMMARY:LC: 543. Diameter Of Binary Tree + 108. Convert Sorted Array To B
+ inary Search Tree
+DESCRIPTION:543. Diameter Of Binary Tree (二叉树的直径) - Easy\nhtt
+ ps://labuladong.online/zh/problem/leetcode/diameter-of-binary-tree/\n\n1
+ 08. Convert Sorted Array To Binary Search Tree (将有序数组转换为
+ 二叉搜索树) - Easy\nhttps://labuladong.online/zh/problem/leetcode/c
+ onvert-sorted-array-to-binary-search-tree/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:LC: 543. Diameter Of Binary Tree + 108. Convert Sorted Array 
+ To Binary Search Tree
+TRIGGER:-PT10M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:hot100-20270107@leetcode-plan
+DTSTAMP:20261230T000000Z
+DTSTART;TZID=America/Toronto:20270107T210000
+DTEND;TZID=America/Toronto:20270107T214000
+SUMMARY:LC: 49. Group Anagrams
+DESCRIPTION:49. Group Anagrams (字母异位词分组) - Medium\nhttps://
+ labuladong.online/zh/problem/leetcode/group-anagrams/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:LC: 49. Group Anagrams
+TRIGGER:-PT10M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:hot100-20270108@leetcode-plan
+DTSTAMP:20261230T000000Z
+DTSTART;TZID=America/Toronto:20270108T210000
+DTEND;TZID=America/Toronto:20270108T214000
+SUMMARY:LC: 128. Longest Consecutive Sequence
+DESCRIPTION:128. Longest Consecutive Sequence (最长连续序列) - Medi
+ um\nhttps://labuladong.online/zh/problem/leetcode/longest-consecutive-se
+ quence/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:LC: 128. Longest Consecutive Sequence
+TRIGGER:-PT10M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:hot100-20270109@leetcode-plan
+DTSTAMP:20261230T000000Z
+DTSTART;TZID=America/Toronto:20270109T210000
+DTEND;TZID=America/Toronto:20270109T220000
+SUMMARY:LC: 11. Container With Most Water + 15. 3Sum
+DESCRIPTION:11. Container With Most Water (盛最多水的容器) - Mediu
+ m\nhttps://labuladong.online/zh/problem/leetcode/container-with-most-wat
+ er/\n\n15. 3Sum (三数之和) - Medium\nhttps://labuladong.online/zh/pr
+ oblem/leetcode/3sum/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:LC: 11. Container With Most Water + 15. 3Sum
+TRIGGER:-PT10M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:hot100-20270110@leetcode-plan
+DTSTAMP:20261230T000000Z
+DTSTART;TZID=America/Toronto:20270110T210000
+DTEND;TZID=America/Toronto:20270110T220000
+SUMMARY:LC: 75. Sort Colors + 3. Longest Substring Without Repeating Char
+ acters
+DESCRIPTION:75. Sort Colors (颜色分类) - Medium\nhttps://labuladong.o
+ nline/zh/problem/leetcode/sort-colors/\n\n3. Longest Substring Without R
+ epeating Characters (无重复字符的最长子串) - Medium\nhttps://l
+ abuladong.online/zh/problem/leetcode/longest-substring-without-repeating
+ -characters/\nGuide: https://labuladong.online/zh/algo/essential-techniq
+ ue/sliding-window-framework/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:LC: 75. Sort Colors + 3. Longest Substring Without Repeating 
+ Characters
+TRIGGER:-PT10M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:hot100-20270111@leetcode-plan
+DTSTAMP:20261230T000000Z
+DTSTART;TZID=America/Toronto:20270111T210000
+DTEND;TZID=America/Toronto:20270111T214000
+SUMMARY:LC: 438. Find All Anagrams In A String
+DESCRIPTION:438. Find All Anagrams In A String (找到字符串中所有
+ 字母异位词) - Medium\nhttps://labuladong.online/zh/problem/leetcode
+ /find-all-anagrams-in-a-string/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:LC: 438. Find All Anagrams In A String
+TRIGGER:-PT10M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:hot100-20270112@leetcode-plan
+DTSTAMP:20261230T000000Z
+DTSTART;TZID=America/Toronto:20270112T210000
+DTEND;TZID=America/Toronto:20270112T214000
+SUMMARY:LC: 560. Subarray Sum Equals K
+DESCRIPTION:560. Subarray Sum Equals K (和为 K 的子数组) - Medium\n
+ https://labuladong.online/zh/problem/leetcode/subarray-sum-equals-k/\nGu
+ ide: https://labuladong.online/zh/algo/data-structure/prefix-sum/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:LC: 560. Subarray Sum Equals K
+TRIGGER:-PT10M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:hot100-20270113@leetcode-plan
+DTSTAMP:20261230T000000Z
+DTSTART;TZID=America/Toronto:20270113T210000
+DTEND;TZID=America/Toronto:20270113T214000
+SUMMARY:LC: 53. Maximum Subarray
+DESCRIPTION:53. Maximum Subarray (最大子数组和) - Medium\nhttps://l
+ abuladong.online/zh/problem/leetcode/maximum-subarray/\nGuide: https://l
+ abuladong.online/zh/algo/dynamic-programming/maximum-subarray/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:LC: 53. Maximum Subarray
+TRIGGER:-PT10M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:hot100-20270114@leetcode-plan
+DTSTAMP:20261230T000000Z
+DTSTART;TZID=America/Toronto:20270114T210000
+DTEND;TZID=America/Toronto:20270114T214000
+SUMMARY:LC: 56. Merge Intervals
+DESCRIPTION:56. Merge Intervals (合并区间) - Medium\nhttps://labulado
+ ng.online/zh/problem/leetcode/merge-intervals/\nGuide: https://labuladon
+ g.online/zh/algo/practice-in-action/interval-problem-summary/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:LC: 56. Merge Intervals
+TRIGGER:-PT10M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:hot100-20270115@leetcode-plan
+DTSTAMP:20261230T000000Z
+DTSTART;TZID=America/Toronto:20270115T210000
+DTEND;TZID=America/Toronto:20270115T214000
+SUMMARY:LC: 189. Rotate Array
+DESCRIPTION:189. Rotate Array (轮转数组) - Medium\nhttps://labuladong
+ .online/zh/problem/leetcode/rotate-array/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:LC: 189. Rotate Array
+TRIGGER:-PT10M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:hot100-20270116@leetcode-plan
+DTSTAMP:20261230T000000Z
+DTSTART;TZID=America/Toronto:20270116T210000
+DTEND;TZID=America/Toronto:20270116T220000
+SUMMARY:LC: 238. Product Of Array Except Self + 31. Next Permutation
+DESCRIPTION:238. Product Of Array Except Self (除自身以外数组的
+ 乘积) - Medium\nhttps://labuladong.online/zh/problem/leetcode/product-
+ of-array-except-self/\n\n31. Next Permutation (下一个排列) - Medium
+ \nhttps://labuladong.online/zh/problem/leetcode/next-permutation/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:LC: 238. Product Of Array Except Self + 31. Next Permutation
+TRIGGER:-PT10M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:hot100-20270117@leetcode-plan
+DTSTAMP:20261230T000000Z
+DTSTART;TZID=America/Toronto:20270117T210000
+DTEND;TZID=America/Toronto:20270117T220000
+SUMMARY:LC: 73. Set Matrix Zeroes + 48. Rotate Image
+DESCRIPTION:73. Set Matrix Zeroes (矩阵置零) - Medium\nhttps://labula
+ dong.online/zh/problem/leetcode/set-matrix-zeroes/\n\n48. Rotate Image (
+ 旋转图像) - Medium\nhttps://labuladong.online/zh/problem/leetcode/ro
+ tate-image/\nGuide: https://labuladong.online/zh/algo/practice-in-action
+ /2d-array-traversal-summary/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:LC: 73. Set Matrix Zeroes + 48. Rotate Image
+TRIGGER:-PT10M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:hot100-20270118@leetcode-plan
+DTSTAMP:20261230T000000Z
+DTSTART;TZID=America/Toronto:20270118T210000
+DTEND;TZID=America/Toronto:20270118T214000
+SUMMARY:LC: 54. Spiral Matrix
+DESCRIPTION:54. Spiral Matrix (螺旋矩阵) - Medium\nhttps://labuladong
+ .online/zh/problem/leetcode/spiral-matrix/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:LC: 54. Spiral Matrix
+TRIGGER:-PT10M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:hot100-20270119@leetcode-plan
+DTSTAMP:20261230T000000Z
+DTSTART;TZID=America/Toronto:20270119T210000
+DTEND;TZID=America/Toronto:20270119T214000
+SUMMARY:LC: 240. Search A 2D Matrix II
+DESCRIPTION:240. Search A 2D Matrix II (搜索二维矩阵 II) - Medium\n
+ https://labuladong.online/zh/problem/leetcode/search-a-2d-matrix-ii/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:LC: 240. Search A 2D Matrix II
+TRIGGER:-PT10M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:hot100-20270120@leetcode-plan
+DTSTAMP:20261230T000000Z
+DTSTART;TZID=America/Toronto:20270120T210000
+DTEND;TZID=America/Toronto:20270120T214000
+SUMMARY:LC: 74. Search A 2D Matrix
+DESCRIPTION:74. Search A 2D Matrix (搜索二维矩阵) - Medium\nhttps:/
+ /labuladong.online/zh/problem/leetcode/search-a-2d-matrix/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:LC: 74. Search A 2D Matrix
+TRIGGER:-PT10M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:hot100-20270121@leetcode-plan
+DTSTAMP:20261230T000000Z
+DTSTART;TZID=America/Toronto:20270121T210000
+DTEND;TZID=America/Toronto:20270121T214000
+SUMMARY:LC: 34. Find First And Last Position Of Element In Sorted Array
+DESCRIPTION:34. Find First And Last Position Of Element In Sorted Array (
+ 在排序数组中查找元素的第一个和最后一个位置) - Mediu
+ m\nhttps://labuladong.online/zh/problem/leetcode/find-first-and-last-pos
+ ition-of-element-in-sorted-array/\nGuide: https://labuladong.online/zh/a
+ lgo/essential-technique/binary-search-framework/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:LC: 34. Find First And Last Position Of Element In Sorted Arr
+ ay
+TRIGGER:-PT10M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:hot100-20270122@leetcode-plan
+DTSTAMP:20261230T000000Z
+DTSTART;TZID=America/Toronto:20270122T210000
+DTEND;TZID=America/Toronto:20270122T214000
+SUMMARY:LC: 33. Search In Rotated Sorted Array
+DESCRIPTION:33. Search In Rotated Sorted Array (搜索旋转排序数组)
+  - Medium\nhttps://labuladong.online/zh/problem/leetcode/search-in-rotat
+ ed-sorted-array/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:LC: 33. Search In Rotated Sorted Array
+TRIGGER:-PT10M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:hot100-20270123@leetcode-plan
+DTSTAMP:20261230T000000Z
+DTSTART;TZID=America/Toronto:20270123T210000
+DTEND;TZID=America/Toronto:20270123T220000
+SUMMARY:LC: 153. Find Minimum In Rotated Sorted Array + 287. Find The Dup
+ licate Number
+DESCRIPTION:153. Find Minimum In Rotated Sorted Array (寻找旋转排序
+ 数组中的最小值) - Medium\nhttps://labuladong.online/zh/problem/le
+ etcode/find-minimum-in-rotated-sorted-array/\n\n287. Find The Duplicate 
+ Number (寻找重复数) - Medium\nhttps://labuladong.online/zh/problem/
+ leetcode/find-the-duplicate-number/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:LC: 153. Find Minimum In Rotated Sorted Array + 287. Find The
+  Duplicate Number
+TRIGGER:-PT10M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:hot100-20270124@leetcode-plan
+DTSTAMP:20261230T000000Z
+DTSTART;TZID=America/Toronto:20270124T210000
+DTEND;TZID=America/Toronto:20270124T220000
+SUMMARY:LC: 142. Linked List Cycle II + 19. Remove Nth Node From End Of L
+ ist
+DESCRIPTION:142. Linked List Cycle II (环形链表 II) - Medium\nhttps:/
+ /labuladong.online/zh/problem/leetcode/linked-list-cycle-ii/\nGuide: htt
+ ps://labuladong.online/zh/algo/essential-technique/linked-list-skills-su
+ mmary/\n\n19. Remove Nth Node From End Of List (删除链表的倒数第
+  N 个结点) - Medium\nhttps://labuladong.online/zh/problem/leetcode/re
+ move-nth-node-from-end-of-list/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:LC: 142. Linked List Cycle II + 19. Remove Nth Node From End 
+ Of List
+TRIGGER:-PT10M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:hot100-20270125@leetcode-plan
+DTSTAMP:20261230T000000Z
+DTSTART;TZID=America/Toronto:20270125T210000
+DTEND;TZID=America/Toronto:20270125T214000
+SUMMARY:LC: 24. Swap Nodes In Pairs
+DESCRIPTION:24. Swap Nodes In Pairs (两两交换链表中的节点) - Me
+ dium\nhttps://labuladong.online/zh/problem/leetcode/swap-nodes-in-pairs/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:LC: 24. Swap Nodes In Pairs
+TRIGGER:-PT10M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:hot100-20270126@leetcode-plan
+DTSTAMP:20261230T000000Z
+DTSTART;TZID=America/Toronto:20270126T210000
+DTEND;TZID=America/Toronto:20270126T214000
+SUMMARY:LC: 2. Add Two Numbers
+DESCRIPTION:2. Add Two Numbers (两数相加) - Medium\nhttps://labuladon
+ g.online/zh/problem/leetcode/add-two-numbers/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:LC: 2. Add Two Numbers
+TRIGGER:-PT10M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:hot100-20270127@leetcode-plan
+DTSTAMP:20261230T000000Z
+DTSTART;TZID=America/Toronto:20270127T210000
+DTEND;TZID=America/Toronto:20270127T214000
+SUMMARY:LC: 138. Copy List With Random Pointer
+DESCRIPTION:138. Copy List With Random Pointer (随机链表的复制) - 
+ Medium\nhttps://labuladong.online/zh/problem/leetcode/copy-list-with-ran
+ dom-pointer/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:LC: 138. Copy List With Random Pointer
+TRIGGER:-PT10M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:hot100-20270128@leetcode-plan
+DTSTAMP:20261230T000000Z
+DTSTART;TZID=America/Toronto:20270128T210000
+DTEND;TZID=America/Toronto:20270128T214000
+SUMMARY:LC: 148. Sort List
+DESCRIPTION:148. Sort List (排序链表) - Medium\nhttps://labuladong.on
+ line/zh/problem/leetcode/sort-list/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:LC: 148. Sort List
+TRIGGER:-PT10M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:hot100-20270129@leetcode-plan
+DTSTAMP:20261230T000000Z
+DTSTART;TZID=America/Toronto:20270129T210000
+DTEND;TZID=America/Toronto:20270129T214000
+SUMMARY:LC: 146. LRU Cache
+DESCRIPTION:146. LRU Cache (LRU 缓存) - Medium\nhttps://labuladong.onli
+ ne/zh/problem/leetcode/lru-cache/\nGuide: https://labuladong.online/zh/a
+ lgo/data-structure/lru-cache/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:LC: 146. LRU Cache
+TRIGGER:-PT10M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:hot100-20270130@leetcode-plan
+DTSTAMP:20261230T000000Z
+DTSTART;TZID=America/Toronto:20270130T210000
+DTEND;TZID=America/Toronto:20270130T220000
+SUMMARY:LC: 155. Min Stack + 394. Decode String
+DESCRIPTION:155. Min Stack (最小栈) - Medium\nhttps://labuladong.onlin
+ e/zh/problem/leetcode/min-stack/\n\n394. Decode String (字符串解码)
+  - Medium\nhttps://labuladong.online/zh/problem/leetcode/decode-string/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:LC: 155. Min Stack + 394. Decode String
+TRIGGER:-PT10M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:hot100-20270131@leetcode-plan
+DTSTAMP:20261230T000000Z
+DTSTART;TZID=America/Toronto:20270131T210000
+DTEND;TZID=America/Toronto:20270131T220000
+SUMMARY:LC: 739. Daily Temperatures + 102. Binary Tree Level Order Traver
+ sal
+DESCRIPTION:739. Daily Temperatures (每日温度) - Medium\nhttps://labu
+ ladong.online/zh/problem/leetcode/daily-temperatures/\nGuide: https://la
+ buladong.online/zh/algo/data-structure/monotonic-stack/\n\n102. Binary T
+ ree Level Order Traversal (二叉树的层序遍历) - Medium\nhttps://l
+ abuladong.online/zh/problem/leetcode/binary-tree-level-order-traversal/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:LC: 739. Daily Temperatures + 102. Binary Tree Level Order Tr
+ aversal
+TRIGGER:-PT10M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:hot100-20270201@leetcode-plan
+DTSTAMP:20261230T000000Z
+DTSTART;TZID=America/Toronto:20270201T210000
+DTEND;TZID=America/Toronto:20270201T214000
+SUMMARY:LC: 199. Binary Tree Right Side View
+DESCRIPTION:199. Binary Tree Right Side View (二叉树的右视图) - Me
+ dium\nhttps://labuladong.online/zh/problem/leetcode/binary-tree-right-si
+ de-view/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:LC: 199. Binary Tree Right Side View
+TRIGGER:-PT10M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:hot100-20270202@leetcode-plan
+DTSTAMP:20261230T000000Z
+DTSTART;TZID=America/Toronto:20270202T210000
+DTEND;TZID=America/Toronto:20270202T214000
+SUMMARY:LC: 98. Validate Binary Search Tree
+DESCRIPTION:98. Validate Binary Search Tree (验证二叉搜索树) - Med
+ ium\nhttps://labuladong.online/zh/problem/leetcode/validate-binary-searc
+ h-tree/\nGuide: https://labuladong.online/zh/algo/data-structure/bst-par
+ t1/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:LC: 98. Validate Binary Search Tree
+TRIGGER:-PT10M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:hot100-20270203@leetcode-plan
+DTSTAMP:20261230T000000Z
+DTSTART;TZID=America/Toronto:20270203T210000
+DTEND;TZID=America/Toronto:20270203T214000
+SUMMARY:LC: 230. Kth Smallest Element In A BST
+DESCRIPTION:230. Kth Smallest Element In A BST (二叉搜索树中第K小
+ 的元素) - Medium\nhttps://labuladong.online/zh/problem/leetcode/kth-s
+ mallest-element-in-a-bst/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:LC: 230. Kth Smallest Element In A BST
+TRIGGER:-PT10M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:hot100-20270204@leetcode-plan
+DTSTAMP:20261230T000000Z
+DTSTART;TZID=America/Toronto:20270204T210000
+DTEND;TZID=America/Toronto:20270204T214000
+SUMMARY:LC: 114. Flatten Binary Tree To Linked List
+DESCRIPTION:114. Flatten Binary Tree To Linked List (二叉树展开为
+ 链表) - Medium\nhttps://labuladong.online/zh/problem/leetcode/flatten-
+ binary-tree-to-linked-list/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:LC: 114. Flatten Binary Tree To Linked List
+TRIGGER:-PT10M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:hot100-20270205@leetcode-plan
+DTSTAMP:20261230T000000Z
+DTSTART;TZID=America/Toronto:20270205T210000
+DTEND;TZID=America/Toronto:20270205T214000
+SUMMARY:LC: 105. Construct Binary Tree From Preorder And Inorder Traversa
+ l
+DESCRIPTION:105. Construct Binary Tree From Preorder And Inorder Traversa
+ l (从前序与中序遍历序列构造二叉树) - Medium\nhttps://labu
+ ladong.online/zh/problem/leetcode/construct-binary-tree-from-preorder-an
+ d-inorder-traversal/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:LC: 105. Construct Binary Tree From Preorder And Inorder Trav
+ ersal
+TRIGGER:-PT10M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:hot100-20270206@leetcode-plan
+DTSTAMP:20261230T000000Z
+DTSTART;TZID=America/Toronto:20270206T210000
+DTEND;TZID=America/Toronto:20270206T220000
+SUMMARY:LC: 42. Trapping Rain Water
+DESCRIPTION:42. Trapping Rain Water (接雨水) - Hard\nhttps://labuladon
+ g.online/zh/problem/leetcode/trapping-rain-water/\nGuide: https://labula
+ dong.online/zh/algo/frequency-interview/trapping-rain-water/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:LC: 42. Trapping Rain Water
+TRIGGER:-PT10M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:hot100-20270207@leetcode-plan
+DTSTAMP:20261230T000000Z
+DTSTART;TZID=America/Toronto:20270207T210000
+DTEND;TZID=America/Toronto:20270207T220000
+SUMMARY:LC: 41. First Missing Positive
+DESCRIPTION:41. First Missing Positive (缺失的第一个正数) - Hard\
+ nhttps://labuladong.online/zh/problem/leetcode/first-missing-positive/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:LC: 41. First Missing Positive
+TRIGGER:-PT10M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:hot100-20270208@leetcode-plan
+DTSTAMP:20261230T000000Z
+DTSTART;TZID=America/Toronto:20270208T210000
+DTEND;TZID=America/Toronto:20270208T214000
+SUMMARY:LC: 437. Path Sum III
+DESCRIPTION:437. Path Sum III (路径总和 III) - Medium\nhttps://labula
+ dong.online/zh/problem/leetcode/path-sum-iii/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:LC: 437. Path Sum III
+TRIGGER:-PT10M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:hot100-20270209@leetcode-plan
+DTSTAMP:20261230T000000Z
+DTSTART;TZID=America/Toronto:20270209T210000
+DTEND;TZID=America/Toronto:20270209T214000
+SUMMARY:LC: 236. Lowest Common Ancestor Of A Binary Tree
+DESCRIPTION:236. Lowest Common Ancestor Of A Binary Tree (二叉树的最
+ 近公共祖先) - Medium\nhttps://labuladong.online/zh/problem/leetcode
+ /lowest-common-ancestor-of-a-binary-tree/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:LC: 236. Lowest Common Ancestor Of A Binary Tree
+TRIGGER:-PT10M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:hot100-20270210@leetcode-plan
+DTSTAMP:20261230T000000Z
+DTSTART;TZID=America/Toronto:20270210T210000
+DTEND;TZID=America/Toronto:20270210T214000
+SUMMARY:LC: 200. Number Of Islands
+DESCRIPTION:200. Number Of Islands (岛屿数量) - Medium\nhttps://labul
+ adong.online/zh/problem/leetcode/number-of-islands/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:LC: 200. Number Of Islands
+TRIGGER:-PT10M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:hot100-20270211@leetcode-plan
+DTSTAMP:20261230T000000Z
+DTSTART;TZID=America/Toronto:20270211T210000
+DTEND;TZID=America/Toronto:20270211T214000
+SUMMARY:LC: 994. Rotting Oranges
+DESCRIPTION:994. Rotting Oranges (腐烂的橘子) - Medium\nhttps://labu
+ ladong.online/zh/problem/leetcode/rotting-oranges/\nGuide: https://labul
+ adong.online/zh/algo/essential-technique/bfs-framework/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:LC: 994. Rotting Oranges
+TRIGGER:-PT10M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:hot100-20270212@leetcode-plan
+DTSTAMP:20261230T000000Z
+DTSTART;TZID=America/Toronto:20270212T210000
+DTEND;TZID=America/Toronto:20270212T214000
+SUMMARY:LC: 207. Course Schedule
+DESCRIPTION:207. Course Schedule (课程表) - Medium\nhttps://labuladong
+ .online/zh/problem/leetcode/course-schedule/\nGuide: https://labuladong.
+ online/zh/algo/data-structure/cycle-detection/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:LC: 207. Course Schedule
+TRIGGER:-PT10M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:hot100-20270213@leetcode-plan
+DTSTAMP:20261230T000000Z
+DTSTART;TZID=America/Toronto:20270213T210000
+DTEND;TZID=America/Toronto:20270213T220000
+SUMMARY:LC: 76. Minimum Window Substring
+DESCRIPTION:76. Minimum Window Substring (最小覆盖子串) - Hard\nhtt
+ ps://labuladong.online/zh/problem/leetcode/minimum-window-substring/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:LC: 76. Minimum Window Substring
+TRIGGER:-PT10M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:hot100-20270214@leetcode-plan
+DTSTAMP:20261230T000000Z
+DTSTART;TZID=America/Toronto:20270214T210000
+DTEND;TZID=America/Toronto:20270214T220000
+SUMMARY:LC: 239. Sliding Window Maximum
+DESCRIPTION:239. Sliding Window Maximum (滑动窗口最大值) - Hard\nh
+ ttps://labuladong.online/zh/problem/leetcode/sliding-window-maximum/\nGu
+ ide: https://labuladong.online/zh/algo/data-structure/monotonic-queue/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:LC: 239. Sliding Window Maximum
+TRIGGER:-PT10M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:hot100-20270215@leetcode-plan
+DTSTAMP:20261230T000000Z
+DTSTART;TZID=America/Toronto:20270215T210000
+DTEND;TZID=America/Toronto:20270215T214000
+SUMMARY:LC: 208. Implement Trie Prefix Tree
+DESCRIPTION:208. Implement Trie Prefix Tree (实现 Trie (前缀树)) - M
+ edium\nhttps://labuladong.online/zh/problem/leetcode/implement-trie-pref
+ ix-tree/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:LC: 208. Implement Trie Prefix Tree
+TRIGGER:-PT10M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:hot100-20270216@leetcode-plan
+DTSTAMP:20261230T000000Z
+DTSTART;TZID=America/Toronto:20270216T210000
+DTEND;TZID=America/Toronto:20270216T214000
+SUMMARY:LC: 46. Permutations
+DESCRIPTION:46. Permutations (全排列) - Medium\nhttps://labuladong.onl
+ ine/zh/problem/leetcode/permutations/\nGuide: https://labuladong.online/
+ zh/algo/essential-technique/backtrack-framework/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:LC: 46. Permutations
+TRIGGER:-PT10M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:hot100-20270217@leetcode-plan
+DTSTAMP:20261230T000000Z
+DTSTART;TZID=America/Toronto:20270217T210000
+DTEND;TZID=America/Toronto:20270217T214000
+SUMMARY:LC: 78. Subsets
+DESCRIPTION:78. Subsets (子集) - Medium\nhttps://labuladong.online/zh/p
+ roblem/leetcode/subsets/\nGuide: https://labuladong.online/zh/algo/essen
+ tial-technique/permutation-combination-subset-all-in-one/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:LC: 78. Subsets
+TRIGGER:-PT10M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:hot100-20270218@leetcode-plan
+DTSTAMP:20261230T000000Z
+DTSTART;TZID=America/Toronto:20270218T210000
+DTEND;TZID=America/Toronto:20270218T214000
+SUMMARY:LC: 39. Combination Sum
+DESCRIPTION:39. Combination Sum (组合总和) - Medium\nhttps://labulado
+ ng.online/zh/problem/leetcode/combination-sum/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:LC: 39. Combination Sum
+TRIGGER:-PT10M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:hot100-20270219@leetcode-plan
+DTSTAMP:20261230T000000Z
+DTSTART;TZID=America/Toronto:20270219T210000
+DTEND;TZID=America/Toronto:20270219T214000
+SUMMARY:LC: 17. Letter Combinations Of A Phone Number
+DESCRIPTION:17. Letter Combinations Of A Phone Number (电话号码的字
+ 母组合) - Medium\nhttps://labuladong.online/zh/problem/leetcode/lette
+ r-combinations-of-a-phone-number/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:LC: 17. Letter Combinations Of A Phone Number
+TRIGGER:-PT10M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:hot100-20270220@leetcode-plan
+DTSTAMP:20261230T000000Z
+DTSTART;TZID=America/Toronto:20270220T210000
+DTEND;TZID=America/Toronto:20270220T220000
+SUMMARY:LC: 25. Reverse Nodes In K Group
+DESCRIPTION:25. Reverse Nodes In K Group (K 个一组翻转链表) - Hard
+ \nhttps://labuladong.online/zh/problem/leetcode/reverse-nodes-in-k-group
+ /
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:LC: 25. Reverse Nodes In K Group
+TRIGGER:-PT10M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:hot100-20270221@leetcode-plan
+DTSTAMP:20261230T000000Z
+DTSTART;TZID=America/Toronto:20270221T210000
+DTEND;TZID=America/Toronto:20270221T220000
+SUMMARY:LC: 23. Merge K Sorted Lists
+DESCRIPTION:23. Merge K Sorted Lists (合并 K 个升序链表) - Hard\nh
+ ttps://labuladong.online/zh/problem/leetcode/merge-k-sorted-lists/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:LC: 23. Merge K Sorted Lists
+TRIGGER:-PT10M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:hot100-20270222@leetcode-plan
+DTSTAMP:20261230T000000Z
+DTSTART;TZID=America/Toronto:20270222T210000
+DTEND;TZID=America/Toronto:20270222T214000
+SUMMARY:LC: 22. Generate Parentheses
+DESCRIPTION:22. Generate Parentheses (括号生成) - Medium\nhttps://lab
+ uladong.online/zh/problem/leetcode/generate-parentheses/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:LC: 22. Generate Parentheses
+TRIGGER:-PT10M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:hot100-20270223@leetcode-plan
+DTSTAMP:20261230T000000Z
+DTSTART;TZID=America/Toronto:20270223T210000
+DTEND;TZID=America/Toronto:20270223T214000
+SUMMARY:LC: 131. Palindrome Partitioning
+DESCRIPTION:131. Palindrome Partitioning (分割回文串) - Medium\nhttp
+ s://labuladong.online/zh/problem/leetcode/palindrome-partitioning/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:LC: 131. Palindrome Partitioning
+TRIGGER:-PT10M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:hot100-20270224@leetcode-plan
+DTSTAMP:20261230T000000Z
+DTSTART;TZID=America/Toronto:20270224T210000
+DTEND;TZID=America/Toronto:20270224T214000
+SUMMARY:LC: 79. Word Search
+DESCRIPTION:79. Word Search (单词搜索) - Medium\nhttps://labuladong.o
+ nline/zh/problem/leetcode/word-search/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:LC: 79. Word Search
+TRIGGER:-PT10M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:hot100-20270225@leetcode-plan
+DTSTAMP:20261230T000000Z
+DTSTART;TZID=America/Toronto:20270225T210000
+DTEND;TZID=America/Toronto:20270225T214000
+SUMMARY:LC: 215. Kth Largest Element In An Array
+DESCRIPTION:215. Kth Largest Element In An Array (数组中的第K个最
+ 大元素) - Medium\nhttps://labuladong.online/zh/problem/leetcode/kth-l
+ argest-element-in-an-array/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:LC: 215. Kth Largest Element In An Array
+TRIGGER:-PT10M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:hot100-20270226@leetcode-plan
+DTSTAMP:20261230T000000Z
+DTSTART;TZID=America/Toronto:20270226T210000
+DTEND;TZID=America/Toronto:20270226T214000
+SUMMARY:LC: 347. Top K Frequent Elements
+DESCRIPTION:347. Top K Frequent Elements (前 K 个高频元素) - Medium
+ \nhttps://labuladong.online/zh/problem/leetcode/top-k-frequent-elements/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:LC: 347. Top K Frequent Elements
+TRIGGER:-PT10M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:hot100-20270227@leetcode-plan
+DTSTAMP:20261230T000000Z
+DTSTART;TZID=America/Toronto:20270227T210000
+DTEND;TZID=America/Toronto:20270227T220000
+SUMMARY:LC: 84. Largest Rectangle In Histogram
+DESCRIPTION:84. Largest Rectangle In Histogram (柱状图中最大的矩
+ 形) - Hard\nhttps://labuladong.online/zh/problem/leetcode/largest-recta
+ ngle-in-histogram/\nGuide: https://labuladong.online/zh/algo/problem-set
+ /monotonic-stack/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:LC: 84. Largest Rectangle In Histogram
+TRIGGER:-PT10M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:hot100-20270228@leetcode-plan
+DTSTAMP:20261230T000000Z
+DTSTART;TZID=America/Toronto:20270228T210000
+DTEND;TZID=America/Toronto:20270228T220000
+SUMMARY:LC: 124. Binary Tree Maximum Path Sum
+DESCRIPTION:124. Binary Tree Maximum Path Sum (二叉树中的最大路
+ 径和) - Hard\nhttps://labuladong.online/zh/problem/leetcode/binary-tre
+ e-maximum-path-sum/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:LC: 124. Binary Tree Maximum Path Sum
+TRIGGER:-PT10M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:hot100-20270301@leetcode-plan
+DTSTAMP:20261230T000000Z
+DTSTART;TZID=America/Toronto:20270301T210000
+DTEND;TZID=America/Toronto:20270301T214000
+SUMMARY:LC: 55. Jump Game
+DESCRIPTION:55. Jump Game (跳跃游戏) - Medium\nhttps://labuladong.onl
+ ine/zh/problem/leetcode/jump-game/\nGuide: https://labuladong.online/zh/
+ algo/essential-technique/greedy/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:LC: 55. Jump Game
+TRIGGER:-PT10M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:hot100-20270302@leetcode-plan
+DTSTAMP:20261230T000000Z
+DTSTART;TZID=America/Toronto:20270302T210000
+DTEND;TZID=America/Toronto:20270302T214000
+SUMMARY:LC: 45. Jump Game II
+DESCRIPTION:45. Jump Game II (跳跃游戏 II) - Medium\nhttps://labulado
+ ng.online/zh/problem/leetcode/jump-game-ii/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:LC: 45. Jump Game II
+TRIGGER:-PT10M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:hot100-20270303@leetcode-plan
+DTSTAMP:20261230T000000Z
+DTSTART;TZID=America/Toronto:20270303T210000
+DTEND;TZID=America/Toronto:20270303T214000
+SUMMARY:LC: 763. Partition Labels
+DESCRIPTION:763. Partition Labels (划分字母区间) - Medium\nhttps://
+ labuladong.online/zh/problem/leetcode/partition-labels/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:LC: 763. Partition Labels
+TRIGGER:-PT10M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:hot100-20270304@leetcode-plan
+DTSTAMP:20261230T000000Z
+DTSTART;TZID=America/Toronto:20270304T210000
+DTEND;TZID=America/Toronto:20270304T214000
+SUMMARY:LC: 198. House Robber
+DESCRIPTION:198. House Robber (打家劫舍) - Medium\nhttps://labuladong
+ .online/zh/problem/leetcode/house-robber/\nGuide: https://labuladong.onl
+ ine/zh/algo/essential-technique/dynamic-programming-framework/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:LC: 198. House Robber
+TRIGGER:-PT10M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:hot100-20270305@leetcode-plan
+DTSTAMP:20261230T000000Z
+DTSTART;TZID=America/Toronto:20270305T210000
+DTEND;TZID=America/Toronto:20270305T214000
+SUMMARY:LC: 279. Perfect Squares
+DESCRIPTION:279. Perfect Squares (完全平方数) - Medium\nhttps://labu
+ ladong.online/zh/problem/leetcode/perfect-squares/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:LC: 279. Perfect Squares
+TRIGGER:-PT10M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:hot100-20270306@leetcode-plan
+DTSTAMP:20261230T000000Z
+DTSTART;TZID=America/Toronto:20270306T210000
+DTEND;TZID=America/Toronto:20270306T220000
+SUMMARY:LC: 51. N Queens
+DESCRIPTION:51. N Queens (N 皇后) - Hard\nhttps://labuladong.online/zh/
+ problem/leetcode/n-queens/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:LC: 51. N Queens
+TRIGGER:-PT10M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:hot100-20270307@leetcode-plan
+DTSTAMP:20261230T000000Z
+DTSTART;TZID=America/Toronto:20270307T210000
+DTEND;TZID=America/Toronto:20270307T220000
+SUMMARY:LC: 295. Find Median From Data Stream
+DESCRIPTION:295. Find Median From Data Stream (数据流的中位数) - H
+ ard\nhttps://labuladong.online/zh/problem/leetcode/find-median-from-data
+ -stream/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:LC: 295. Find Median From Data Stream
+TRIGGER:-PT10M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:hot100-20270308@leetcode-plan
+DTSTAMP:20261230T000000Z
+DTSTART;TZID=America/Toronto:20270308T210000
+DTEND;TZID=America/Toronto:20270308T214000
+SUMMARY:LC: 322. Coin Change
+DESCRIPTION:322. Coin Change (零钱兑换) - Medium\nhttps://labuladong.
+ online/zh/problem/leetcode/coin-change/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:LC: 322. Coin Change
+TRIGGER:-PT10M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:hot100-20270309@leetcode-plan
+DTSTAMP:20261230T000000Z
+DTSTART;TZID=America/Toronto:20270309T210000
+DTEND;TZID=America/Toronto:20270309T214000
+SUMMARY:LC: 139. Word Break
+DESCRIPTION:139. Word Break (单词拆分) - Medium\nhttps://labuladong.o
+ nline/zh/problem/leetcode/word-break/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:LC: 139. Word Break
+TRIGGER:-PT10M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:hot100-20270310@leetcode-plan
+DTSTAMP:20261230T000000Z
+DTSTART;TZID=America/Toronto:20270310T210000
+DTEND;TZID=America/Toronto:20270310T214000
+SUMMARY:LC: 300. Longest Increasing Subsequence
+DESCRIPTION:300. Longest Increasing Subsequence (最长递增子序列) -
+  Medium\nhttps://labuladong.online/zh/problem/leetcode/longest-increasin
+ g-subsequence/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:LC: 300. Longest Increasing Subsequence
+TRIGGER:-PT10M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:hot100-20270311@leetcode-plan
+DTSTAMP:20261230T000000Z
+DTSTART;TZID=America/Toronto:20270311T210000
+DTEND;TZID=America/Toronto:20270311T214000
+SUMMARY:LC: 152. Maximum Product Subarray
+DESCRIPTION:152. Maximum Product Subarray (乘积最大子数组) - Mediu
+ m\nhttps://labuladong.online/zh/problem/leetcode/maximum-product-subarra
+ y/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:LC: 152. Maximum Product Subarray
+TRIGGER:-PT10M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:hot100-20270312@leetcode-plan
+DTSTAMP:20261230T000000Z
+DTSTART;TZID=America/Toronto:20270312T210000
+DTEND;TZID=America/Toronto:20270312T214000
+SUMMARY:LC: 416. Partition Equal Subset Sum
+DESCRIPTION:416. Partition Equal Subset Sum (分割等和子集) - Medium
+ \nhttps://labuladong.online/zh/problem/leetcode/partition-equal-subset-s
+ um/\nGuide: https://labuladong.online/zh/algo/dynamic-programming/knapsa
+ ck2/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:LC: 416. Partition Equal Subset Sum
+TRIGGER:-PT10M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:hot100-20270313@leetcode-plan
+DTSTAMP:20261230T000000Z
+DTSTART;TZID=America/Toronto:20270313T210000
+DTEND;TZID=America/Toronto:20270313T220000
+SUMMARY:LC: 4. Median Of Two Sorted Arrays
+DESCRIPTION:4. Median Of Two Sorted Arrays (寻找两个正序数组的
+ 中位数) - Hard\nhttps://labuladong.online/zh/problem/leetcode/median-
+ of-two-sorted-arrays/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:LC: 4. Median Of Two Sorted Arrays
+TRIGGER:-PT10M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:hot100-20270314@leetcode-plan
+DTSTAMP:20261230T000000Z
+DTSTART;TZID=America/Toronto:20270314T210000
+DTEND;TZID=America/Toronto:20270314T220000
+SUMMARY:LC: 32. Longest Valid Parentheses
+DESCRIPTION:32. Longest Valid Parentheses (最长有效括号) - Hard\nht
+ tps://labuladong.online/zh/problem/leetcode/longest-valid-parentheses/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:LC: 32. Longest Valid Parentheses
+TRIGGER:-PT10M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:hot100-20270315@leetcode-plan
+DTSTAMP:20261230T000000Z
+DTSTART;TZID=America/Toronto:20270315T210000
+DTEND;TZID=America/Toronto:20270315T214000
+SUMMARY:LC: 62. Unique Paths
+DESCRIPTION:62. Unique Paths (不同路径) - Medium\nhttps://labuladong.
+ online/zh/problem/leetcode/unique-paths/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:LC: 62. Unique Paths
+TRIGGER:-PT10M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:hot100-20270316@leetcode-plan
+DTSTAMP:20261230T000000Z
+DTSTART;TZID=America/Toronto:20270316T210000
+DTEND;TZID=America/Toronto:20270316T214000
+SUMMARY:LC: 64. Minimum Path Sum
+DESCRIPTION:64. Minimum Path Sum (最小路径和) - Medium\nhttps://labu
+ ladong.online/zh/problem/leetcode/minimum-path-sum/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:LC: 64. Minimum Path Sum
+TRIGGER:-PT10M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:hot100-20270317@leetcode-plan
+DTSTAMP:20261230T000000Z
+DTSTART;TZID=America/Toronto:20270317T210000
+DTEND;TZID=America/Toronto:20270317T214000
+SUMMARY:LC: 5. Longest Palindromic Substring
+DESCRIPTION:5. Longest Palindromic Substring (最长回文子串) - Mediu
+ m\nhttps://labuladong.online/zh/problem/leetcode/longest-palindromic-sub
+ string/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:LC: 5. Longest Palindromic Substring
+TRIGGER:-PT10M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:hot100-20270318@leetcode-plan
+DTSTAMP:20261230T000000Z
+DTSTART;TZID=America/Toronto:20270318T210000
+DTEND;TZID=America/Toronto:20270318T214000
+SUMMARY:LC: 1143. Longest Common Subsequence
+DESCRIPTION:1143. Longest Common Subsequence (最长公共子序列) - Me
+ dium\nhttps://labuladong.online/zh/problem/leetcode/longest-common-subse
+ quence/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:LC: 1143. Longest Common Subsequence
+TRIGGER:-PT10M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:hot100-20270319@leetcode-plan
+DTSTAMP:20261230T000000Z
+DTSTART;TZID=America/Toronto:20270319T210000
+DTEND;TZID=America/Toronto:20270319T214000
+SUMMARY:LC: 72. Edit Distance
+DESCRIPTION:72. Edit Distance (编辑距离) - Hard\nhttps://labuladong.o
+ nline/zh/problem/leetcode/edit-distance/\nGuide: https://labuladong.onli
+ ne/zh/algo/dynamic-programming/edit-distance/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:LC: 72. Edit Distance
+TRIGGER:-PT10M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:hot100-20270320@leetcode-plan
+DTSTAMP:20261230T000000Z
+DTSTART;TZID=America/Toronto:20270320T210000
+DTEND;TZID=America/Toronto:20270320T220000
+SUMMARY:LC: Catch up and redo ★ problems
+DESCRIPTION:Finish anything you missed\, then redo your ★ problems with
+ out looking at old code.
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:LC: Catch up and redo ★ problems
+TRIGGER:-PT10M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:hot100-20270321@leetcode-plan
+DTSTAMP:20261230T000000Z
+DTSTART;TZID=America/Toronto:20270321T210000
+DTEND;TZID=America/Toronto:20270321T220000
+SUMMARY:LC: Catch up and redo ★ problems
+DESCRIPTION:Finish anything you missed\, then redo your ★ problems with
+ out looking at old code.
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:LC: Catch up and redo ★ problems
+TRIGGER:-PT10M
+END:VALARM
+END:VEVENT
+END:VCALENDAR
