@@ -7,7 +7,8 @@ on:
     branches: [main]
   workflow_dispatch:
 
-# LeetHub pushes several commits at once. Only the last one needs a run.
+# LeetHub makes about four pushes per solution, a second or two apart. Each one cancels the run
+# before it, and the wait below keeps Codex from starting until the last push has arrived.
 concurrency:
   group: explain
   cancel-in-progress: true
@@ -20,6 +21,9 @@ jobs:
     runs-on: ubuntu-latest
     timeout-minutes: 30
     steps:
+      - name: Wait for LeetHub to finish
+        if: ${{ github.event_name == 'push' }}
+        run: sleep 30
       - uses: actions/checkout@v4
         with:
           ref: main
