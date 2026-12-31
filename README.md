@@ -9,6 +9,7 @@ Here is a Collection of my answers to LeetCode questions, hopefully acing the co
 | ------- |
 | [0001-two-sum](https://github.com/Sam120204/LeetCode/tree/master/0001-two-sum) |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/Sam120204/LeetCode/tree/master/0121-best-time-to-buy-and-sell-stock) |
+| [0136-single-number](https://github.com/Sam120204/LeetCode/tree/master/0136-single-number) |
 | [0169-majority-element](https://github.com/Sam120204/LeetCode/tree/master/0169-majority-element) |
 | [0283-move-zeroes](https://github.com/Sam120204/LeetCode/tree/master/0283-move-zeroes) |
 ## Hash Table
@@ -40,4 +41,8 @@ Here is a Collection of my answers to LeetCode questions, hopefully acing the co
 |  |
 | ------- |
 | [0169-majority-element](https://github.com/Sam120204/LeetCode/tree/master/0169-majority-element) |
+## Bit Manipulation
+|  |
+| ------- |
+| [0136-single-number](https://github.com/Sam120204/LeetCode/tree/master/0136-single-number) |
 <!---LeetCode Topics End-->
