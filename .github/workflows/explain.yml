@@ -59,3 +59,16 @@ jobs:
             sleep 5
           done
           exit 1
+      - name: Refresh the website
+        # The site shows a new solution even when Codex could not explain it.
+        if: ${{ !cancelled() }}
+        env:
+          LEETCODE_REFRESH_SECRET: ${{ secrets.LEETCODE_REFRESH_SECRET }}
+        run: |
+          if [ -z "$LEETCODE_REFRESH_SECRET" ]; then
+            echo '::warning::Add the LEETCODE_REFRESH_SECRET secret to refresh the website after each push'
+            exit 0
+          fi
+          curl --fail-with-body --silent --show-error --max-time 30 --retry 3 --retry-all-errors --retry-delay 10 \
+            --request POST --header "Authorization: Bearer $LEETCODE_REFRESH_SECRET" \
+            https://www.jiayouzhong.com/api/leetcode-refresh
