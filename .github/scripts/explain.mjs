@@ -1,57 +1,25 @@
 // Writes notes.json beside each solution that LeetHub has synced: the question's details from
-// LeetCode, and an explanation of the code from an OpenAI model. Unchanged solutions are skipped.
+// LeetCode, and an explanation of the code from Codex. Unchanged solutions are skipped.
 import { execFileSync } from 'node:child_process'
 import { createHash } from 'node:crypto'
-import { existsSync, readdirSync, readFileSync, writeFileSync } from 'node:fs'
-import { join } from 'node:path'
+import { existsSync, mkdtempSync, readdirSync, readFileSync, writeFileSync } from 'node:fs'
+import { tmpdir } from 'node:os'
+import { join, resolve } from 'node:path'
 
-const { OPENAI_API_KEY, OPENAI_URL = 'https://api.openai.com/v1/responses', LEETCODE_URL = 'https://leetcode.com/graphql' } = process.env
-const MODEL = process.env.OPENAI_MODEL || 'gpt-6.3-astra'
-
-const text = { type: 'string' }
-const schema = {
-  type: 'object',
-  additionalProperties: false,
-  required: ['ask', 'insight', 'steps', 'cost', 'next'],
-  properties: {
-    ask: { ...text, description: 'What the question asks, in one plain sentence.' },
-    insight: { ...text, description: 'The one idea that makes the solution work, in one or two short sentences.' },
-    steps: { type: 'array', items: text, description: 'Three to five steps that walk through this code. Each is one or two short sentences.' },
-    cost: { ...text, description: 'Time and space, such as "O(n) time, O(1) space".' },
-    next: { ...text, description: 'A better approach or a bug to fix next time, in one or two sentences. Empty if there is nothing useful to say.' },
-  },
-}
-
-const instructions = `You write revision notes for someone preparing for coding interviews. They read them months later to remember how they solved a question.
-Explain the code they actually wrote, not the textbook answer. Use their variable names, and say why each step works.
-If there are several languages and they take different approaches, start the step with the language it is about.
-If the code is wrong or slow for some inputs, say so in "next". Work out the cost from the code itself.
-Use plain words and no Markdown.
-
-An example of the style:
-${JSON.stringify({
-  ask: 'Find the length of the longest strictly increasing subsequence.',
-  insight: 'Every increasing subsequence ends somewhere, so find the best one ending at each index.',
-  steps: [
-    'Let dp[i] be the longest increasing subsequence that ends at i. Each starts at 1, which is the number alone.',
-    'Look at every earlier j. If nums[j] < nums[i], number i can extend it: dp[i] = max(dp[i], dp[j] + 1).',
-    'The best may end anywhere, so return the maximum of dp and not the last entry.',
-  ],
-  cost: 'O(n²) time, O(n) space',
-  next: 'Keep the smallest tail for each length and binary search it, for O(n log n).',
-})}`
+const { CODEX_API_KEY, LEETCODE_URL = 'https://leetcode.com/graphql' } = process.env
+const settings = resolve('.github/codex')
 
 async function request(url, options) {
   for (let attempt = 1; ; attempt++) {
     try {
-      const response = await fetch(url, { method: 'POST', signal: AbortSignal.timeout(180_000), ...options })
+      const response = await fetch(url, { method: 'POST', signal: AbortSignal.timeout(30_000), ...options })
       if (response.ok) return await response.json()
       const error = new Error(`${new URL(url).host} answered ${response.status}: ${(await response.text()).slice(0, 300)}`)
       error.final = response.status < 500 && response.status !== 429
       throw error
     } catch (error) {
       if (error.final || attempt === 3) throw error
-      await new Promise((resolve) => setTimeout(resolve, attempt * 5000))
+      await new Promise((done) => setTimeout(done, attempt * 5000))
     }
   }
 }
@@ -68,22 +36,24 @@ async function readQuestion(slug) {
   return { id: Number(question.questionFrontendId), title: question.title, difficulty: question.difficulty, tags: question.topicTags.map(({ name }) => name) }
 }
 
-async function explain(question, statement, files) {
+/** Runs Codex once, in an empty folder where it can only read. */
+function explain(question, statement, files) {
   const code = files.map(({ name, content }) => `File ${name}:\n${content}`).join('\n\n')
-  const response = await request(OPENAI_URL, {
-    headers: { 'content-type': 'application/json', authorization: `Bearer ${OPENAI_API_KEY}` },
-    body: JSON.stringify({
-      model: MODEL,
-      instructions,
-      input: `${question.title}\n\n${statement}\n\nMy solution:\n\n${code}`,
-      text: { format: { type: 'json_schema', name: 'notes', strict: true, schema } },
-    }),
-  })
-  const answer = response.output?.flatMap(({ content }) => content ?? []).find(({ type }) => type === 'output_text')?.text
-  if (response.status !== 'completed' || !answer) throw new Error(`The model gave no answer (${response.status})`)
-  const notes = JSON.parse(answer)
-  if (!notes.insight || notes.steps.length === 0) throw new Error('The model gave an empty explanation')
-  return notes
+  const folder = mkdtempSync(join(tmpdir(), 'explain-'))
+  const answer = join(folder, 'answer.json')
+  execFileSync(
+    'codex',
+    ['exec', '--ephemeral', '--skip-git-repo-check', '--sandbox', 'read-only', '--cd', folder, '--output-schema', join(settings, 'schema.json'), '--output-last-message', answer, '-'],
+    {
+      input: `${readFileSync(join(settings, 'prompt.md'), 'utf8')}\n# Question: ${question.title}\n\n${statement}\n\n# Their solution\n\n${code}\n`,
+      stdio: ['pipe', 'inherit', 'inherit'],
+      timeout: 10 * 60_000,
+    },
+  )
+  const { ask, insight, steps, cost, next } = JSON.parse(readFileSync(answer, 'utf8'))
+  const isText = (value) => typeof value === 'string'
+  if (![ask, insight, cost, next].every(isText) || !insight || !Array.isArray(steps) || steps.length === 0 || !steps.every(isText)) throw new Error('Codex gave an incomplete explanation')
+  return { ask, insight, steps, cost, next }
 }
 
 const plainText = (html) =>
@@ -106,11 +76,11 @@ for (const folder of synced) {
   try {
     const notes = { ...saved, ...(await readQuestion(folder.replace(/^\d+-/, ''))) }
     notes.updatedAt = execFileSync('git', ['log', '-1', '--format=%cI', '--', ...names.map((name) => join(folder, name))], { encoding: 'utf8' }).trim()
-    if (OPENAI_API_KEY) {
+    if (CODEX_API_KEY) {
       const readme = join(folder, 'README.md')
-      Object.assign(notes, await explain(notes, existsSync(readme) ? plainText(readFileSync(readme, 'utf8')) : '', files), { codeHash })
+      Object.assign(notes, explain(notes, existsSync(readme) ? plainText(readFileSync(readme, 'utf8')) : '', files), { codeHash })
     } else {
-      console.log(`::warning::Add the OPENAI_API_KEY secret to get an explanation for ${folder}`)
+      console.log(`::warning::Add the CODEX_API_KEY secret to get an explanation for ${folder}`)
     }
     writeFileSync(path, `${JSON.stringify(notes, null, 2)}\n`)
     console.log(`Updated ${folder}`)

@@ -1,0 +1,13 @@
+model_provider = "aicode007"
+model = "gpt-6.2-sol"
+model_reasoning_effort = "high"
+model_verbosity = "high"
+
+[model_providers.aicode007]
+name = "OpenAI"
+base_url = "https://api.aicode007.com"
+model_catalog_url = "https://api.aicode007.com/v1/models"
+wire_api = "responses"
+requires_openai_auth = true
+supports_standalone_web_search = true
+capabilities.remote_compaction = "v2"

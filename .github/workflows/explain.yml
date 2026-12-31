@@ -18,7 +18,7 @@ permissions:
 jobs:
   explain:
     runs-on: ubuntu-latest
-    timeout-minutes: 15
+    timeout-minutes: 30
     steps:
       - uses: actions/checkout@v4
         with:
@@ -27,11 +27,20 @@ jobs:
       - uses: actions/setup-node@v4
         with:
           node-version: 22
+      - name: Set up Codex
+        run: |
+          npm install --global @openai/codex@0.180.0
+          mkdir -p "$CODEX_HOME"
+          cp .github/codex/config.toml "$CODEX_HOME/config.toml"
+          if [ -n "$CODEX_API_KEY" ]; then printenv CODEX_API_KEY | codex login --with-api-key; fi
+        env:
+          CODEX_HOME: ${{ runner.temp }}/codex
+          CODEX_API_KEY: ${{ secrets.CODEX_API_KEY }}
       - name: Explain new and changed solutions
         run: node .github/scripts/explain.mjs
         env:
-          OPENAI_API_KEY: ${{ secrets.OPENAI_API_KEY }}
-          OPENAI_MODEL: ${{ vars.OPENAI_MODEL }}
+          CODEX_HOME: ${{ runner.temp }}/codex
+          CODEX_API_KEY: ${{ secrets.CODEX_API_KEY }}
       - name: Save the notes
         # Keeps what was finished even when one question failed.
         if: ${{ !cancelled() }}

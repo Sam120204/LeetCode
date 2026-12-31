@@ -1,0 +1,12 @@
+{
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["ask", "insight", "steps", "cost", "next"],
+  "properties": {
+    "ask": { "type": "string", "description": "What the question asks, in one plain sentence." },
+    "insight": { "type": "string", "description": "The one idea that makes the solution work, in one or two short sentences." },
+    "steps": { "type": "array", "items": { "type": "string" }, "description": "Three to five steps that walk through this code. Each is one or two short sentences." },
+    "cost": { "type": "string", "description": "Time and space, such as \"O(n) time, O(1) space\"." },
+    "next": { "type": "string", "description": "A better approach or a bug to fix next time, in one or two sentences. Empty if there is nothing useful to say." }
+  }
+}
