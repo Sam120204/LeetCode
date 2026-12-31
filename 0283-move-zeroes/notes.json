@@ -1,0 +1,21 @@
+{
+  "id": 283,
+  "title": "Move Zeroes",
+  "difficulty": "Easy",
+  "tags": [
+    "Array",
+    "Two Pointers"
+  ],
+  "updatedAt": "2026-12-30T22:35:37-05:00",
+  "ask": "Push every zero to the end, in place, keeping the order of the rest.",
+  "insight": "Do not move the zeros. Move the non-zero values forward, and the zeros end up at the back by themselves.",
+  "steps": [
+    "Keep a pointer called nonzero: the slot where the next non-zero value belongs.",
+    "Scan with i. When nums[i] is not 0, swap it with nums[nonzero] and move nonzero forward.",
+    "Everything before nonzero is always non-zero and in its original order.",
+    "Everything between nonzero and i is zero, so each swap only sends a zero backwards."
+  ],
+  "cost": "O(n) time, O(1) space",
+  "next": "",
+  "codeHash": "4830bfbf18a88d92dabe85e40d167b4911656b139c872f2aa604cae938c34625"
+}

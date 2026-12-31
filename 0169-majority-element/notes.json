@@ -1,0 +1,25 @@
+{
+  "id": 169,
+  "title": "Majority Element",
+  "difficulty": "Easy",
+  "tags": [
+    "Array",
+    "Hash Table",
+    "Divide and Conquer",
+    "Sorting",
+    "Counting",
+    "Boyer–Moore Majority Vote Algorithm"
+  ],
+  "updatedAt": "2026-12-31T14:58:15-05:00",
+  "ask": "Find the value that appears more than n/2 times.",
+  "insight": "A value that fills more than half the array cannot avoid the middle once the array is sorted.",
+  "steps": [
+    "Python: sort the array and return nums[n // 2]. Wherever the majority block starts, it is long enough to cover the middle index.",
+    "C++: split the array in half and find the majority of each half. The overall majority must win at least one half.",
+    "If both halves agree, return that value.",
+    "If they disagree, count both candidates across the whole range and return the more frequent one."
+  ],
+  "cost": "O(n log n) time",
+  "next": "Boyer–Moore voting does it in O(n) time and O(1) space: keep a candidate and a counter that goes up on a match and down otherwise.",
+  "codeHash": "bc8a9a51ec118470c5ef4473faddf3a0dd7b111b094d642617cdb9bb11114753"
+}

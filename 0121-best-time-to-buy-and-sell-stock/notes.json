@@ -1,0 +1,20 @@
+{
+  "id": 121,
+  "title": "Best Time to Buy and Sell Stock",
+  "difficulty": "Easy",
+  "tags": [
+    "Array",
+    "Dynamic Programming"
+  ],
+  "updatedAt": "2026-12-31T13:50:44-05:00",
+  "ask": "Buy once, sell once later: what is the best profit?",
+  "insight": "If you sell on day i, the best day to have bought is the cheapest day so far.",
+  "steps": [
+    "Let dp[i] be the lowest price from day 0 to day i, so dp[i] = min(dp[i-1], prices[i]).",
+    "Selling on day i earns prices[i] - dp[i].",
+    "Keep the largest of those profits. It starts at 0, which covers prices that only fall."
+  ],
+  "cost": "O(n) time, O(n) space",
+  "next": "Only the last minimum is ever read, so one variable replaces the array.",
+  "codeHash": "95d7a860d743390e656b907f28b16d3b05a9bf3b38a90511c63890b5f875aa17"
+}

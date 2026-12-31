@@ -1,0 +1,48 @@
+name: Explain solutions
+
+# Runs whenever LeetHub pushes a solution. It saves the LeetCode labels and an explanation
+# of the code in notes.json beside the solution, which the /leetcode page of sam-web shows.
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+# LeetHub pushes several commits at once. Only the last one needs a run.
+concurrency:
+  group: explain
+  cancel-in-progress: true
+
+permissions:
+  contents: write
+
+jobs:
+  explain:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+          fetch-depth: 0
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - name: Explain new and changed solutions
+        run: node .github/scripts/explain.mjs
+        env:
+          OPENAI_API_KEY: ${{ secrets.OPENAI_API_KEY }}
+          OPENAI_MODEL: ${{ vars.OPENAI_MODEL }}
+      - name: Save the notes
+        # Keeps what was finished even when one question failed.
+        if: ${{ !cancelled() }}
+        run: |
+          git add -- '*/notes.json'
+          git diff --cached --quiet && exit 0
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git commit -m 'Update solution notes'
+          for attempt in 1 2 3; do
+            git pull --rebase origin main && git push origin HEAD:main && exit 0
+            sleep 5
+          done
+          exit 1

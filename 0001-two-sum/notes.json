@@ -1,0 +1,21 @@
+{
+  "id": 1,
+  "title": "Two Sum",
+  "difficulty": "Easy",
+  "tags": [
+    "Array",
+    "Hash Table"
+  ],
+  "updatedAt": "2026-12-30T22:18:15-05:00",
+  "ask": "Find the two indices whose values add up to the target.",
+  "insight": "For each number, the only partner that works is target minus that number. A hash map tells you instantly whether that partner exists.",
+  "steps": [
+    "Go through the array once and map each value to the list of indices where it appears.",
+    "Go through it again. For each number, compute the partner it needs: target - nums[i].",
+    "If the partner is a different value and is in the map, return both indices.",
+    "If the partner is the same value (such as 3 + 3 = 6), it needs two different indices, so check that the list holds at least two."
+  ],
+  "cost": "O(n) time, O(n) space",
+  "next": "One pass is enough: check the map for the complement before adding the current number, and the duplicate case disappears.",
+  "codeHash": "5708202b9a0823acf901a0e85f0cc427eb3af94d66908d2852e1cbb899257a9f"
+}

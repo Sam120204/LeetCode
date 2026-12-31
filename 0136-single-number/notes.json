@@ -1,0 +1,20 @@
+{
+  "id": 136,
+  "title": "Single Number",
+  "difficulty": "Easy",
+  "tags": [
+    "Array",
+    "Bit Manipulation"
+  ],
+  "updatedAt": "2026-12-31T15:58:43-05:00",
+  "ask": "Every value appears twice except one. Find that one.",
+  "insight": "Count how often each number appears. The answer is the only one with a count of 1.",
+  "steps": [
+    "Keep a dictionary d from each number to its count.",
+    "Go through nums once. Start a number at 1 the first time it shows up, and add 1 after that.",
+    "Go through the keys of d and return the one whose count is 1. The question promises there is exactly one."
+  ],
+  "cost": "O(n) time, O(n) space",
+  "next": "The question asks for constant space. XOR all the numbers together: pairs cancel to 0, so only the single number is left.",
+  "codeHash": "fee8db15c66f426a40c3ed0b4ed29a83bdd6eb737bc33d9c036c56c674a7be42"
+}
