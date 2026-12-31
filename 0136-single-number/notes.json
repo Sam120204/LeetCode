@@ -6,15 +6,15 @@
     "Array",
     "Bit Manipulation"
   ],
-  "updatedAt": "2026-12-31T15:58:43-05:00",
-  "ask": "Find the only number that appears once in nums in linear time and constant extra space.",
-  "insight": "Use a dictionary to count how often each number appears. The single number is the only key with a count of 1.",
+  "updatedAt": "2026-12-31T16:59:00-05:00",
+  "ask": "Find the only number in nums that appears once when every other number appears twice.",
+  "insight": "XOR cancels pairs of equal numbers, even when they are far apart in the array. Only the number that appears once is left.",
   "steps": [
-    "Start with an empty dictionary d to store each number's count.",
-    "For each i in nums, set d[i] to 1 if i is new. Otherwise, add 1 to its existing count.",
-    "Loop through the keys in d and return the key whose count is 1."
+    "Start res at 0 because XOR with 0 leaves a number unchanged.",
+    "Loop through nums and use res ^= n to XOR each n into res.",
+    "Return res after the loop. Every pair has canceled out, so res holds the single number."
   ],
-  "cost": "O(n) expected time and O(n) extra space, where n is the length of nums.",
-  "next": "The dictionary uses linear extra space, so it misses the constant-space requirement. XOR all the numbers together so each pair cancels and only the single number remains.",
-  "codeHash": "fee8db15c66f426a40c3ed0b4ed29a83bdd6eb737bc33d9c036c56c674a7be42"
+  "cost": "O(n) time for n elements, O(1) extra space.",
+  "next": "",
+  "codeHash": "28064862cf18f056e415dfb34448411da17e42e5724b3f4abf01b9f09fc04c50"
 }
