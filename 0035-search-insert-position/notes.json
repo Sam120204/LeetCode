@@ -1,0 +1,21 @@
+{
+  "id": 35,
+  "title": "Search Insert Position",
+  "difficulty": "Easy",
+  "tags": [
+    "Array",
+    "Binary Search"
+  ],
+  "updatedAt": "2027-01-01T03:44:20-05:00",
+  "ask": "Find the index of target in nums or where it should be inserted to keep nums sorted.",
+  "insight": "Binary search keeps the insertion index between left and right, inclusive. Each comparison cuts the search range roughly in half.",
+  "steps": [
+    "Set left = 0 and right = len(nums) to cover every insertion position, including the end of nums.",
+    "While left < right, set mid = (left + right) // 2. This keeps mid below right, so nums[mid] is safe to read even when right = len(nums).",
+    "If nums[mid] == target, return mid. If nums[mid] < target, set left = mid + 1 because target belongs after mid.",
+    "Otherwise, set right = mid because target belongs at mid or earlier. When left == right, return left because it is the only insertion position left."
+  ],
+  "cost": "O(log n) time, O(1) extra space",
+  "next": "",
+  "codeHash": "605f52e15cec7f31bf0c3081ac0b7911e26ecf6f2c9148433188032f584a5672"
+}
