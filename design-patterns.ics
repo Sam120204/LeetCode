@@ -1,0 +1,386 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Hot100 Plan//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Design Patterns
+X-WR-TIMEZONE:America/Toronto
+BEGIN:VTIMEZONE
+TZID:America/Toronto
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0500
+TZOFFSETTO:-0400
+TZNAME:EDT
+DTSTART:20070311T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0400
+TZOFFSETTO:-0500
+TZNAME:EST
+DTSTART:20071104T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:design-pattern-20270102@leetcode-plan
+DTSTAMP:20270102T040000Z
+DTSTART;TZID=America/Toronto:20270102T220000
+DTEND;TZID=America/Toronto:20270102T222000
+SUMMARY:DP: Singleton
+DESCRIPTION:Singleton (实现单例模式) - Easy\, Creational\nhttps://l
+ abuladong.online/zh/problem/design-pattern/singleton/description/\n\nTut
+ orial: https://labuladong.online/zh/fullstack/design-pattern/singleton/\
+ n\nIntroduction: https://labuladong.online/zh/fullstack/intro/design-pat
+ tern/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:DP: Singleton
+TRIGGER:-PT5M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:design-pattern-20270104@leetcode-plan
+DTSTAMP:20270102T040000Z
+DTSTART;TZID=America/Toronto:20270104T214000
+DTEND;TZID=America/Toronto:20270104T220000
+SUMMARY:DP: Factory Method
+DESCRIPTION:Factory Method (实现工厂方法模式) - Easy\, Creational
+ \nhttps://labuladong.online/zh/problem/design-pattern/factory-method/des
+ cription/\n\nTutorial: https://labuladong.online/zh/fullstack/design-pat
+ tern/factory-method/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:DP: Factory Method
+TRIGGER:-PT5M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:design-pattern-20270105@leetcode-plan
+DTSTAMP:20270102T040000Z
+DTSTART;TZID=America/Toronto:20270105T214000
+DTEND;TZID=America/Toronto:20270105T221000
+SUMMARY:DP: Abstract Factory
+DESCRIPTION:Abstract Factory (实现抽象工厂模式) - Medium\, Creati
+ onal\nhttps://labuladong.online/zh/problem/design-pattern/abstract-facto
+ ry/description/\n\nTutorial: https://labuladong.online/zh/fullstack/desi
+ gn-pattern/abstract-factory/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:DP: Abstract Factory
+TRIGGER:-PT5M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:design-pattern-20270106@leetcode-plan
+DTSTAMP:20270102T040000Z
+DTSTART;TZID=America/Toronto:20270106T214000
+DTEND;TZID=America/Toronto:20270106T221000
+SUMMARY:DP: Builder
+DESCRIPTION:Builder (实现生成器模式) - Medium\, Creational\nhttps:
+ //labuladong.online/zh/problem/design-pattern/builder/description/\n\nTu
+ torial: https://labuladong.online/zh/fullstack/design-pattern/builder/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:DP: Builder
+TRIGGER:-PT5M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:design-pattern-20270107@leetcode-plan
+DTSTAMP:20270102T040000Z
+DTSTART;TZID=America/Toronto:20270107T214000
+DTEND;TZID=America/Toronto:20270107T220000
+SUMMARY:DP: Prototype
+DESCRIPTION:Prototype (实现原型模式) - Easy\, Creational\nhttps://l
+ abuladong.online/zh/problem/design-pattern/prototype/description/\n\nTut
+ orial: https://labuladong.online/zh/fullstack/design-pattern/prototype/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:DP: Prototype
+TRIGGER:-PT5M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:design-pattern-20270113@leetcode-plan
+DTSTAMP:20270102T040000Z
+DTSTART;TZID=America/Toronto:20270113T214000
+DTEND;TZID=America/Toronto:20270113T221000
+SUMMARY:DP: Adapter
+DESCRIPTION:Adapter (实现适配器模式) - Medium\, Structural\nhttps:
+ //labuladong.online/zh/problem/design-pattern/adapter/description/\n\nTu
+ torial: https://labuladong.online/zh/fullstack/design-pattern/adapter/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:DP: Adapter
+TRIGGER:-PT5M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:design-pattern-20270115@leetcode-plan
+DTSTAMP:20270102T040000Z
+DTSTART;TZID=America/Toronto:20270115T214000
+DTEND;TZID=America/Toronto:20270115T220000
+SUMMARY:DP: Bridge
+DESCRIPTION:Bridge (实现桥接模式) - Easy\, Structural\nhttps://labu
+ ladong.online/zh/problem/design-pattern/bridge/description/\n\nTutorial:
+  https://labuladong.online/zh/fullstack/design-pattern/bridge/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:DP: Bridge
+TRIGGER:-PT5M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:design-pattern-20270119@leetcode-plan
+DTSTAMP:20270102T040000Z
+DTSTART;TZID=America/Toronto:20270119T214000
+DTEND;TZID=America/Toronto:20270119T221000
+SUMMARY:DP: Composite
+DESCRIPTION:Composite (实现组合模式) - Medium\, Structural\nhttps:/
+ /labuladong.online/zh/problem/design-pattern/composite/description/\n\nT
+ utorial: https://labuladong.online/zh/fullstack/design-pattern/composite
+ /
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:DP: Composite
+TRIGGER:-PT5M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:design-pattern-20270120@leetcode-plan
+DTSTAMP:20270102T040000Z
+DTSTART;TZID=America/Toronto:20270120T214000
+DTEND;TZID=America/Toronto:20270120T221000
+SUMMARY:DP: Decorator
+DESCRIPTION:Decorator (实现装饰模式) - Medium\, Structural\nhttps:/
+ /labuladong.online/zh/problem/design-pattern/decorator/description/\n\nT
+ utorial: https://labuladong.online/zh/fullstack/design-pattern/decorator
+ /
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:DP: Decorator
+TRIGGER:-PT5M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:design-pattern-20270125@leetcode-plan
+DTSTAMP:20270102T040000Z
+DTSTART;TZID=America/Toronto:20270125T214000
+DTEND;TZID=America/Toronto:20270125T221000
+SUMMARY:DP: Facade
+DESCRIPTION:Facade (实现外观模式) - Medium\, Structural\nhttps://la
+ buladong.online/zh/problem/design-pattern/facade/description/\n\nTutoria
+ l: https://labuladong.online/zh/fullstack/design-pattern/facade/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:DP: Facade
+TRIGGER:-PT5M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:design-pattern-20270126@leetcode-plan
+DTSTAMP:20270102T040000Z
+DTSTART;TZID=America/Toronto:20270126T214000
+DTEND;TZID=America/Toronto:20270126T220000
+SUMMARY:DP: Flyweight
+DESCRIPTION:Flyweight (实现享元模式) - Easy\, Structural\nhttps://l
+ abuladong.online/zh/problem/design-pattern/flyweight/description/\n\nTut
+ orial: https://labuladong.online/zh/fullstack/design-pattern/flyweight/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:DP: Flyweight
+TRIGGER:-PT5M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:design-pattern-20270127@leetcode-plan
+DTSTAMP:20270102T040000Z
+DTSTART;TZID=America/Toronto:20270127T214000
+DTEND;TZID=America/Toronto:20270127T221000
+SUMMARY:DP: Proxy
+DESCRIPTION:Proxy (代理模式 - 缓存代理) - Medium\, Structural\nht
+ tps://labuladong.online/zh/problem/design-pattern/proxy/description/\n\n
+ Tutorial: https://labuladong.online/zh/fullstack/design-pattern/proxy/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:DP: Proxy
+TRIGGER:-PT5M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:design-pattern-20270201@leetcode-plan
+DTSTAMP:20270102T040000Z
+DTSTART;TZID=America/Toronto:20270201T214000
+DTEND;TZID=America/Toronto:20270201T220000
+SUMMARY:DP: Chain of Responsibility
+DESCRIPTION:Chain of Responsibility (实现责任链模式) - Easy\, Beha
+ vioral\nhttps://labuladong.online/zh/problem/design-pattern/chain-of-res
+ ponsibility/description/\n\nTutorial: https://labuladong.online/zh/fulls
+ tack/design-pattern/chain-of-responsibility/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:DP: Chain of Responsibility
+TRIGGER:-PT5M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:design-pattern-20270202@leetcode-plan
+DTSTAMP:20270102T040000Z
+DTSTART;TZID=America/Toronto:20270202T214000
+DTEND;TZID=America/Toronto:20270202T220000
+SUMMARY:DP: Command
+DESCRIPTION:Command (实现命令模式) - Easy\, Behavioral\nhttps://lab
+ uladong.online/zh/problem/design-pattern/command/description/\n\nTutoria
+ l: https://labuladong.online/zh/fullstack/design-pattern/command/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:DP: Command
+TRIGGER:-PT5M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:design-pattern-20270203@leetcode-plan
+DTSTAMP:20270102T040000Z
+DTSTART;TZID=America/Toronto:20270203T214000
+DTEND;TZID=America/Toronto:20270203T221000
+SUMMARY:DP: Interpreter
+DESCRIPTION:Interpreter (解释器模式 - 逻辑表达式求值) - Mediu
+ m\, Behavioral\nhttps://labuladong.online/zh/problem/design-pattern/inte
+ rpreter/description/\n\nTutorial: https://labuladong.online/zh/fullstack
+ /design-pattern/interpreter/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:DP: Interpreter
+TRIGGER:-PT5M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:design-pattern-20270210@leetcode-plan
+DTSTAMP:20270102T040000Z
+DTSTART;TZID=America/Toronto:20270210T214000
+DTEND;TZID=America/Toronto:20270210T221000
+SUMMARY:DP: Iterator
+DESCRIPTION:Iterator (迭代器模式 - 二维集合遍历器) - Medium\,
+  Behavioral\nhttps://labuladong.online/zh/problem/design-pattern/iterato
+ r/description/\n\nTutorial: https://labuladong.online/zh/fullstack/desig
+ n-pattern/iterator/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:DP: Iterator
+TRIGGER:-PT5M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:design-pattern-20270211@leetcode-plan
+DTSTAMP:20270102T040000Z
+DTSTART;TZID=America/Toronto:20270211T214000
+DTEND;TZID=America/Toronto:20270211T221000
+SUMMARY:DP: Mediator
+DESCRIPTION:Mediator (中介者模式 - 聊天室) - Medium\, Behavioral\
+ nhttps://labuladong.online/zh/problem/design-pattern/mediator/descriptio
+ n/\n\nTutorial: https://labuladong.online/zh/fullstack/design-pattern/me
+ diator/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:DP: Mediator
+TRIGGER:-PT5M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:design-pattern-20270216@leetcode-plan
+DTSTAMP:20270102T040000Z
+DTSTART;TZID=America/Toronto:20270216T214000
+DTEND;TZID=America/Toronto:20270216T221000
+SUMMARY:DP: Memento
+DESCRIPTION:Memento (备忘录模式 - 游戏存档) - Medium\, Behaviora
+ l\nhttps://labuladong.online/zh/problem/design-pattern/memento/descripti
+ on/\n\nTutorial: https://labuladong.online/zh/fullstack/design-pattern/m
+ emento/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:DP: Memento
+TRIGGER:-PT5M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:design-pattern-20270217@leetcode-plan
+DTSTAMP:20270102T040000Z
+DTSTART;TZID=America/Toronto:20270217T214000
+DTEND;TZID=America/Toronto:20270217T221000
+SUMMARY:DP: Observer
+DESCRIPTION:Observer (实现观察者模式) - Medium\, Behavioral\nhttps
+ ://labuladong.online/zh/problem/design-pattern/observer/description/\n\n
+ Tutorial: https://labuladong.online/zh/fullstack/design-pattern/observer
+ /
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:DP: Observer
+TRIGGER:-PT5M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:design-pattern-20270218@leetcode-plan
+DTSTAMP:20270102T040000Z
+DTSTART;TZID=America/Toronto:20270218T214000
+DTEND;TZID=America/Toronto:20270218T221000
+SUMMARY:DP: State
+DESCRIPTION:State (状态模式 - 自动售货机) - Medium\, Behavioral\
+ nhttps://labuladong.online/zh/problem/design-pattern/state/description/\
+ n\nTutorial: https://labuladong.online/zh/fullstack/design-pattern/state
+ /
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:DP: State
+TRIGGER:-PT5M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:design-pattern-20270224@leetcode-plan
+DTSTAMP:20270102T040000Z
+DTSTART;TZID=America/Toronto:20270224T214000
+DTEND;TZID=America/Toronto:20270224T220000
+SUMMARY:DP: Strategy
+DESCRIPTION:Strategy (策略模式 - 评分计算器) - Easy\, Behavioral
+ \nhttps://labuladong.online/zh/problem/design-pattern/strategy/descripti
+ on/\n\nTutorial: https://labuladong.online/zh/fullstack/design-pattern/s
+ trategy/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:DP: Strategy
+TRIGGER:-PT5M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:design-pattern-20270225@leetcode-plan
+DTSTAMP:20270102T040000Z
+DTSTART;TZID=America/Toronto:20270225T214000
+DTEND;TZID=America/Toronto:20270225T220000
+SUMMARY:DP: Template Method
+DESCRIPTION:Template Method (模板方法模式 - 数组处理器) - Easy
+ \, Behavioral\nhttps://labuladong.online/zh/problem/design-pattern/templ
+ ate-method/description/\n\nTutorial: https://labuladong.online/zh/fullst
+ ack/design-pattern/template-method/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:DP: Template Method
+TRIGGER:-PT5M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:design-pattern-20270226@leetcode-plan
+DTSTAMP:20270102T040000Z
+DTSTART;TZID=America/Toronto:20270226T214000
+DTEND;TZID=America/Toronto:20270226T221000
+SUMMARY:DP: Visitor
+DESCRIPTION:Visitor (访问者模式 - 员工薪资系统) - Medium\, Beh
+ avioral\nhttps://labuladong.online/zh/problem/design-pattern/visitor/des
+ cription/\n\nTutorial: https://labuladong.online/zh/fullstack/design-pat
+ tern/visitor/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:DP: Visitor
+TRIGGER:-PT5M
+END:VALARM
+END:VEVENT
+END:VCALENDAR

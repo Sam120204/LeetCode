@@ -1,7 +1,8 @@
-# Design Patterns Plan (Python) - DRAFT for review
+# Design Patterns Plan (Python)
 
 All 23 problems from the [labuladong design pattern set](https://labuladong.online/zh/problemset/design-pattern/): 9 easy, 14 medium. All of them accept Python.
 
+- **Calendar:** import [design-patterns.ics](design-patterns.ics)
 - **Dates:** Sat Jan 2 to Fri Feb 26, 2027. The Hot 100 plan does not change.
 - **When:** right after LeetCode, at 9:40 pm Toronto time on weekdays and 10:00 pm on Sat Jan 2. Easy patterns get 20 minutes, medium ones 30.
 - **Extra time:** about 10.0 hours in total, over 22 weeknights and Sat Jan 2.
@@ -42,7 +43,3 @@ Before the first session, read the [introduction](https://labuladong.online/zh/f
 | Wed Feb 24 | 215. Kth Largest Element In An Array (Medium) | [Strategy](https://labuladong.online/zh/problem/design-pattern/strategy/description/) 策略模式 - 评分计算器 | Behavioral | Easy | [read](https://labuladong.online/zh/fullstack/design-pattern/strategy/) | 9:40-10:00 |
 | Thu Feb 25 | 347. Top K Frequent Elements (Medium) | [Template Method](https://labuladong.online/zh/problem/design-pattern/template-method/description/) 模板方法模式 - 数组处理器 | Behavioral | Easy | [read](https://labuladong.online/zh/fullstack/design-pattern/template-method/) | 9:40-10:00 |
 | Fri Feb 26 | 55. Jump Game (Medium) | [Visitor](https://labuladong.online/zh/problem/design-pattern/visitor/description/) 访问者模式 - 员工薪资系统 | Behavioral | Medium | [read](https://labuladong.online/zh/fullstack/design-pattern/visitor/) | 9:40-10:10 |
-
-## Alternative: no extra time on weeknights
-
-Start after Hot 100 ends: one pattern per day at 9:00 pm, Mon Mar 22 to Tue Apr 13, 2027, in the same order.
