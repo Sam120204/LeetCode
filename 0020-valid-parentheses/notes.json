@@ -1,0 +1,22 @@
+{
+  "id": 20,
+  "title": "Valid Parentheses",
+  "difficulty": "Easy",
+  "tags": [
+    "String",
+    "Stack",
+    "Bracket Sequences"
+  ],
+  "updatedAt": "2027-01-01T20:24:45-05:00",
+  "ask": "Check whether every bracket in s is matched by the same type in the correct order.",
+  "insight": "Each closing bracket must match the most recent unmatched opening bracket. That opening bracket is at the top of stack.",
+  "steps": [
+    "Create parentheses to map each opening bracket to its matching closing bracket. Start with an empty stack.",
+    "Loop through s one character at a time. If i is a key in parentheses, push it onto stack so a later closing bracket can match it.",
+    "For a closing bracket, return False if stack is empty because there is no opening bracket to match. Return False if parentheses[stack[-1]] differs from i because the most recent opening bracket must close first.",
+    "Pop the opening bracket after a match. Return True only if stack is empty at the end, since any remaining opening bracket was never closed."
+  ],
+  "cost": "O(n) time and O(n) extra space in the worst case, where n is the length of s.",
+  "next": "",
+  "codeHash": "ad546c197256a20bd3206af875c94919c74be76140b31a382991f88d179f18c1"
+}
