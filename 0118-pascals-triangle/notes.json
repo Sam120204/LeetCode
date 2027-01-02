@@ -1,0 +1,21 @@
+{
+  "id": 118,
+  "title": "Pascal's Triangle",
+  "difficulty": "Easy",
+  "tags": [
+    "Array",
+    "Dynamic Programming"
+  ],
+  "updatedAt": "2027-01-01T20:57:59-05:00",
+  "ask": "Return the first numRows rows of Pascal's triangle.",
+  "insight": "Each row starts and ends with 1. Each pair of adjacent numbers in cur_row gives one middle value in next_row.",
+  "steps": [
+    "Start with an empty res, set cur_row to [1], and set count to 0.",
+    "While count < numRows, append cur_row to res. Create a fresh next_row starting with [1] so building it keeps the saved rows intact.",
+    "For each i from 1 through len(cur_row) - 1, append cur_row[i - 1] + cur_row[i] to next_row. This covers every adjacent pair once.",
+    "Append the trailing 1, set cur_row to next_row, and increment count. Once count reaches numRows, return res."
+  ],
+  "cost": "O(numRows²) time, O(numRows²) space including the output, and O(numRows) extra space.",
+  "next": "The last iteration builds one extra row that gets discarded. Break after appending the final requested row to res.",
+  "codeHash": "ec5af680527a9f85c2d1eff62fabbadfa828853439d81a2cf1b816f09b0507a7"
+}
