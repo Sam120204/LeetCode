@@ -50,4 +50,16 @@ Here is a Collection of my answers to LeetCode questions, hopefully acing the co
 |  |
 | ------- |
 | [0035-search-insert-position](https://github.com/Sam120204/LeetCode/tree/master/0035-search-insert-position) |
+## String
+|  |
+| ------- |
+| [0020-valid-parentheses](https://github.com/Sam120204/LeetCode/tree/master/0020-valid-parentheses) |
+## Stack
+|  |
+| ------- |
+| [0020-valid-parentheses](https://github.com/Sam120204/LeetCode/tree/master/0020-valid-parentheses) |
+## Bracket Sequences
+|  |
+| ------- |
+| [0020-valid-parentheses](https://github.com/Sam120204/LeetCode/tree/master/0020-valid-parentheses) |
 <!---LeetCode Topics End-->
